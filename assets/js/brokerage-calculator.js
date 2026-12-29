@@ -6,10 +6,10 @@
 var BROKER_DATA = {
   shoonya: {
     name: 'Finvasia Shoonya',
-    delivery: { type: 'zero', label: '₹0 Free' },
-    intraday: { type: 'zero', label: '₹0 Free' },
-    futures: { type: 'zero', label: '₹0 Free' },
-    options: { type: 'zero', label: '₹0 Free' }
+    delivery: { type: 'zero', label: '₹0 Free Delivery' },
+    intraday: { type: 'pct_cap', pct: 0.0003, cap: 5, label: '0.03% or ₹5 max' },
+    futures: { type: 'pct_cap', pct: 0.0003, cap: 5, label: '0.03% or ₹5 max' },
+    options: { type: 'flat', flat: 5, label: 'Flat ₹5 / order' }
   },
   zerodha: {
     name: 'Zerodha',
@@ -20,30 +20,30 @@ var BROKER_DATA = {
   },
   groww: {
     name: 'Groww',
-    delivery: { type: 'pct_cap', pct: 0.0005, cap: 20, label: '0.05% or ₹20 max' },
-    intraday: { type: 'pct_cap', pct: 0.0005, cap: 20, label: '0.05% or ₹20 max' },
+    delivery: { type: 'min_pct_cap', pct: 0.001, cap: 20, min: 5, minPct: 0.025, label: '0.1% or ₹20 max (min ₹5)' },
+    intraday: { type: 'pct_cap', pct: 0.001, cap: 20, label: '0.1% or ₹20 max' },
     futures: { type: 'flat', flat: 20, label: 'Flat ₹20 / order' },
     options: { type: 'flat', flat: 20, label: 'Flat ₹20 / order' }
   },
   angelone: {
     name: 'Angel One',
-    delivery: { type: 'zero', label: '₹0 Free Delivery' },
-    intraday: { type: 'pct_cap', pct: 0.0025, cap: 20, label: '0.25% or ₹20 max' },
-    futures: { type: 'flat', flat: 20, label: 'Flat ₹20 / order' },
-    options: { type: 'flat', flat: 20, label: 'Flat ₹20 / order' }
+    delivery: { type: 'min_pct_cap', pct: 0.001, cap: 20, min: 5, label: '0.1% or ₹20 max (min ₹5)*' },
+    intraday: { type: 'min_pct_cap', pct: 0.001, cap: 20, min: 5, label: '0.1% or ₹20 max (min ₹5)*' },
+    futures: { type: 'flat', flat: 20, label: 'Flat ₹20 / order*' },
+    options: { type: 'flat', flat: 20, label: 'Flat ₹20 / order*' }
   },
   upstox: {
     name: 'Upstox',
     delivery: { type: 'pct_cap', pct: 0.025, cap: 20, label: '2.5% or ₹20 max' },
-    intraday: { type: 'pct_cap', pct: 0.0005, cap: 20, label: '0.05% or ₹20 max' },
-    futures: { type: 'flat', flat: 20, label: 'Flat ₹20 / order' },
+    intraday: { type: 'pct_cap', pct: 0.001, cap: 20, label: '0.1% or ₹20 max' },
+    futures: { type: 'pct_cap', pct: 0.0005, cap: 20, label: '0.05% or ₹20 max' },
     options: { type: 'flat', flat: 20, label: 'Flat ₹20 / order' }
   },
   dhan: {
     name: 'Dhan',
     delivery: { type: 'zero', label: '₹0 Free Delivery' },
     intraday: { type: 'pct_cap', pct: 0.0003, cap: 20, label: '0.03% or ₹20 max' },
-    futures: { type: 'pct_cap', pct: 0.0003, cap: 20, label: '0.03% or ₹20 max' },
+    futures: { type: 'flat', flat: 20, label: 'Flat ₹20 / order' },
     options: { type: 'flat', flat: 20, label: 'Flat ₹20 / order' }
   }
 };
@@ -84,18 +84,23 @@ function computeBrokerage(brokerKey, segment, buyTurnover, sellTurnover) {
   if (rule.type === 'zero') {
     buyB = 0;
     sellB = 0;
-    desc = (brokerKey === 'shoonya')
-      ? '100% Zero Brokerage across all segments'
-      : '₹0.00 (' + bInfo.name + ' offers zero brokerage on Equity Delivery)';
+    desc = '₹0.00 (' + bInfo.name + ' offers zero brokerage on Equity Delivery)';
   } else if (rule.type === 'pct_cap') {
     buyB = Math.min(rule.cap, buyTurnover * rule.pct);
     sellB = Math.min(rule.cap, sellTurnover * rule.pct);
     var pctDisplay = (rule.pct * 100).toFixed(rule.pct < 0.001 ? 2 : 1) + '%';
     desc = 'Buy: ₹' + buyB.toFixed(2) + ' + Sell: ₹' + sellB.toFixed(2) + ' (' + pctDisplay + ' or ₹' + rule.cap + '/order max)';
+  } else if (rule.type === 'min_pct_cap') {
+    var buyMin = rule.minPct ? Math.min(rule.min, buyTurnover * rule.minPct) : rule.min;
+    var sellMin = rule.minPct ? Math.min(rule.min, sellTurnover * rule.minPct) : rule.min;
+    buyB = Math.min(rule.cap, Math.max(buyMin, buyTurnover * rule.pct));
+    sellB = Math.min(rule.cap, Math.max(sellMin, sellTurnover * rule.pct));
+    var minPctDisplay = (rule.pct * 100).toFixed(rule.pct < 0.001 ? 2 : 1) + '%';
+    desc = 'Buy: ₹' + buyB.toFixed(2) + ' + Sell: ₹' + sellB.toFixed(2) + ' (' + minPctDisplay + ' or ₹' + rule.cap + '/order max, min ₹' + rule.min + ')';
   } else if (rule.type === 'flat') {
     buyB = rule.flat;
     sellB = rule.flat;
-    desc = 'Buy: ₹' + buyB.toFixed(2) + ' + Sell: ₹' + sellB.toFixed(2) + ' (Flat ₹' + rule.flat + '/order on F&O)';
+    desc = 'Buy: ₹' + buyB.toFixed(2) + ' + Sell: ₹' + sellB.toFixed(2) + ' (Flat ₹' + rule.flat + '/order)';
   }
 
   var total = Math.round((buyB + sellB + Number.EPSILON) * 100) / 100;
@@ -110,9 +115,9 @@ function computeStatutoryTaxes(segment, buyTurnover, sellTurnover, totalTurnover
   } else if (segment === 'intraday') {
     stt = sellTurnover * 0.00025; // 0.025% on sell turnover only
   } else if (segment === 'futures') {
-    stt = sellTurnover * 0.0002; // 0.02% on sell turnover (Budget 2024)
+    stt = sellTurnover * 0.0005; // 0.05% on sell turnover (Union Budget 2026, eff. Apr 1, 2026)
   } else if (segment === 'options') {
-    stt = sellTurnover * 0.001; // 0.1% on sell premium turnover (Budget 2024)
+    stt = sellTurnover * 0.0015; // 0.15% on sell premium turnover (Union Budget 2026, eff. Apr 1, 2026)
   }
   stt = Math.round((stt + Number.EPSILON) * 100) / 100;
 
@@ -221,23 +226,28 @@ function calculateBrokerage() {
     elBreakeven.textContent = '₹' + breakevenPerShare.toFixed(2) + ' / share';
   }
 
-  // Calculate Standard Comparison Brokerage (e.g. Zerodha/Groww ₹40 round trip or percentage)
+  // Calculate Standard Comparison Brokerage (vs Zerodha/flat ₹20-per-order benchmark)
+  var shoonyaRes = computeBrokerage('shoonya', segment, buyTurnover, sellTurnover);
   var stdCompRes = computeBrokerage('zerodha', segment, buyTurnover, sellTurnover);
-  var stdBrokerage = (stdCompRes.total === 0 && segment === 'delivery') ? 40 : stdCompRes.total; // Groww/Upstox charge ₹40 on delivery
-  var stdSavingsWithGst = Math.round((stdBrokerage * 1.18 + Number.EPSILON) * 100) / 100;
+  var stdBrokerage = (stdCompRes.total === 0 && segment === 'delivery') ? 40 : stdCompRes.total;
+  var diffBrokerage = Math.max(0, Math.round((stdBrokerage - shoonyaRes.total + Number.EPSILON) * 100) / 100);
+  var diffWithGst = Math.round((diffBrokerage * 1.18 + Number.EPSILON) * 100) / 100;
 
   var currentBrokerName = BROKER_DATA[broker] ? BROKER_DATA[broker].name : broker;
 
   if (elSavingsBox) {
     elSavingsBox.style.display = 'block';
     if (broker === 'shoonya') {
-      elSavingsBox.innerHTML = '🎉 <strong>Shoonya Advantage:</strong> You paid <strong>₹0.00 brokerage</strong> on this trade! Standard discount brokers would have charged up to <strong>' + formatInr(stdSavingsWithGst) + '</strong> (' + formatInr(stdBrokerage) + ' brokerage + 18% GST).';
-    } else if (brokerage > 0) {
-      var savingsAmount = Math.round((brokerage * 1.18 + Number.EPSILON) * 100) / 100;
-      elSavingsBox.innerHTML = '💡 <strong>Pro Tip:</strong> Switching to a ₹0 zero-brokerage broker like <strong>Finvasia Shoonya</strong> saves you <strong>' + formatInr(savingsAmount) + '</strong> (' + formatInr(brokerage) + ' brokerage + ₹' + (brokerage * 0.18).toFixed(2) + ' GST) on this trade!';
+      if (shoonyaRes.total === 0) {
+        elSavingsBox.innerHTML = '🎉 <strong>Shoonya Delivery:</strong> You paid <strong>₹0.00 brokerage</strong> on Equity Delivery (statutory taxes & DP charges still apply).';
+      } else {
+        elSavingsBox.innerHTML = 'ℹ️ <strong>Shoonya Verified Rate:</strong> Brokerage on this trade is <strong>' + formatInr(shoonyaRes.total) + '</strong> (' + shoonyaRes.desc + '). Compared to ₹20/order brokers (up to <strong>' + formatInr(stdBrokerage) + '</strong>), you save <strong>' + formatInr(diffWithGst) + '</strong> incl. 18% GST — though statutory taxes still apply.';
+      }
+    } else if (brokerage > shoonyaRes.total) {
+      var savingsAmount = Math.round(((brokerage - shoonyaRes.total) * 1.18 + Number.EPSILON) * 100) / 100;
+      elSavingsBox.innerHTML = '💡 <strong>Broker Comparison:</strong> On this trade, <strong>' + currentBrokerName + '</strong> charges <strong>' + formatInr(brokerage) + '</strong> brokerage vs <strong>' + formatInr(shoonyaRes.total) + '</strong> at Shoonya — a difference of <strong>' + formatInr(savingsAmount) + '</strong> (incl. 18% GST).';
     } else {
-      // Free delivery on this broker
-      elSavingsBox.innerHTML = 'ℹ️ <strong>Delivery Notice:</strong> <strong>' + currentBrokerName + '</strong> offers ₹0 brokerage on Equity Delivery. However, on Intraday and F&O trades, switching to <strong>Finvasia Shoonya</strong> saves you up to <strong>₹47.20 (₹40.00 + GST)</strong> per round trip!';
+      elSavingsBox.innerHTML = 'ℹ️ <strong>Delivery Notice:</strong> <strong>' + currentBrokerName + '</strong> offers ₹0 brokerage on Equity Delivery (excluding statutory taxes and DP charges). On Intraday and F&O, check the side-by-side table below.';
     }
   }
 
@@ -266,7 +276,7 @@ function updateComparisonTable(segment, buyTurnover, sellTurnover, grossPnl, sta
       : 'border-bottom: 1px solid var(--border-color-light, #f1f5f9);';
 
     html += '<tr style="' + rowStyle + '">';
-    html += '<td style="padding: 9px 12px;">' + (isActive ? '👉 ' : '') + bInfo.name + (bKey === 'shoonya' ? ' <span style="background: #10b981; color: white; padding: 2px 6px; border-radius: 4px; font-size: 0.72rem; font-weight: 700;">₹0 BROKER</span>' : '') + '</td>';
+    html += '<td style="padding: 9px 12px;">' + (isActive ? '👉 ' : '') + bInfo.name + (bKey === 'shoonya' ? ' <span style="background: #10b981; color: white; padding: 2px 6px; border-radius: 4px; font-size: 0.72rem; font-weight: 700;">LOWEST CAP</span>' : '') + '</td>';
     html += '<td style="padding: 9px 12px; text-align: right; color: ' + (bBrokerage === 0 ? '#10b981' : 'inherit') + ';">' + formatInr(bBrokerage) + '</td>';
     html += '<td style="padding: 9px 12px; text-align: right; color: #D24D57;">' + formatInr(bTotalTax) + '</td>';
     html += '<td style="padding: 9px 12px; text-align: right; font-weight: 700; color: ' + (bNetPnl >= 0 ? '#10b981' : '#ef4444') + ';">' + (bNetPnl >= 0 ? '+' : '') + formatInr(bNetPnl) + '</td>';

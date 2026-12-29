@@ -10,6 +10,15 @@
   },
   
   {
+    "title": "The \"Zero Brokerage\" Myth in Indian Algo Trading: The Hidden Cost That Killed a Profitable Strategy",
+    "url": "/zero-brokerage-myth-hidden-cost-algo-trading-india/",
+    "date": "December 15, 2026",
+    "tags": "algorithmic-trading, stock-market-india, finvasia-shoonya, trading, shoonya-api, personal-finances, investing, nse",
+    "excerpt": "Why a profitable NSE strategy (Gross PF 1.28) lost in 8 of 10 months after fees. Uncovering Shoonya API brokerage, statutory taxes, and the Friction Ratio.",
+    "content": "Editor’s Note &amp; Correction to Our Brokerage Calculator:On our Indian Stock Brokerage &amp; STT Calculator, we previously highlighted Finvasia Shoonya as “₹0 Brokerage across all segments.” Following Shoonya’s revised pricing schedule, Equity Delivery remains ₹0, while Equity Intraday &amp; Futures charge 0.03% per leg (capped at ₹5.00 per leg) and Options charge a flat ₹5.00 per leg (+ 18% GST)—on top of mandatory Indian statutory taxes (STT, Exchange Charges, Stamp Duty, SEBI fees, and 18% GST). We have audited and updated the calculator and all related broker guides against official 2026 pricing pages.1. The Hook: We Built a Winning Signal. The Bill Still Beat Us.When most developers start building an algorithmic trading bot in India, they obsess over: Entry signals,..."
+  },
+  
+  {
     "title": "High-Frequency Trading & Low-Latency Java: Lock-Free Ring Buffers, Zero-GC, and the LMAX Disruptor",
     "url": "/low-latency-java-lock-free-ring-buffers-zero-gc/",
     "date": "October 18, 2026",
@@ -33,7 +42,7 @@
     "date": "September 07, 2026",
     "tags": "tools, algorithmic-trading, personal-finances, investing, finvasia-shoonya, stock-market-india",
     "excerpt": "Free online Indian stock brokerage & STT calculator. Calculate exact STT, GST, SEBI turnover fees, stamp duty, breakeven points, and net P&L across brokers.",
-    "content": "📘 Looking for the Complete Math Breakdown? Understand the statutory tax formulas, Budget STT rules on options, and Java calculation engine in our companion guide: Understanding Indian Stock Market Charges: STT, Stamp Duty, GST, and Brokerage Math. Brokerage &amp; STT Calculator Real-time statutory taxes, broker fees, and net P&amp;L estimation Equity Delivery (Cash) Equity Intraday (Cash) Futures (F&amp;O) Options (F&amp;O Premium) Finvasia Shoonya (₹0 Free) Zerodha (₹0 Free Delivery) Groww (0.05% or ₹20 max) Angel One (₹0 Free Delivery) Upstox (2.5% or ₹20 max) Dhan (₹0 Free Delivery) Buy Price (₹) Sell Price (₹) Quantity Net P&amp;L (Take-Home) ₹0.00 Gross P&amp;L ₹0.00 Total Tax &amp; Charges ₹0.00 Breakeven Points ₹0.00 Fee / Statutory Tax Component Amount (₹) Governing Authority /..."
+    "content": "📘 Looking for the Complete Math Breakdown? Understand the statutory tax formulas, Budget STT rules on options, and Java calculation engine in our companion guide: Understanding Indian Stock Market Charges: STT, Stamp Duty, GST, and Brokerage Math. Brokerage &amp; STT Calculator Real-time statutory taxes, broker fees, and net P&amp;L estimation Equity Delivery (Cash) Equity Intraday (Cash) Futures (F&amp;O) Options (F&amp;O Premium) Finvasia Shoonya (₹0 Del / 0.03% cap ₹5) Zerodha (₹0 Free Delivery) Groww (0.1% or ₹20 max, min ₹5) Angel One (0.1% or ₹20 max, min ₹5*) Upstox (2.5% or ₹20 max) Dhan (₹0 Free Delivery) Buy Price (₹) Sell Price (₹) Quantity Net P&amp;L (Take-Home) ₹0.00 Gross P&amp;L ₹0.00 Total Tax &amp; Charges ₹0.00 Breakeven Points ₹0.00 ⚠️..."
   },
   
   {
@@ -123,7 +132,7 @@
     "date": "August 24, 2026",
     "tags": "programming, java, algorithmic-trading, shoonya-api, finvasia, stock-market-india, nse, bse, fintech",
     "excerpt": "Learn how to authenticate with Shoonya (Finvasia) Trading API in pure Java. Step-by-step guide covering the modern OAuth 2.0 GenAcsTok flow, SHA-256 checksums, IPv6 network fixes, and live WebSocket streaming with accesstoken.",
-    "content": "(Comprehensive Shoonya Finvasia Java API Architecture and Authentication Flow)Introduction: Algorithmic Trading with Shoonya (Finvasia) in IndiaAlgorithmic trading across Indian stock exchanges has evolved rapidly over recent years. Quantitative analysts, retail developers, and finance enthusiasts are increasingly transitioning from manual clicking to building programmatic execution engines that interface directly with the National Stock Exchange (NSE), Bombay Stock Exchange (BSE), and Multi Commodity Exchange (MCX).Among Indian discount brokers, Shoonya by Finvasia holds a unique appeal: it offers a true zero-brokerage model across all trading segments—including Equity Delivery, Equity Intraday, Futures &amp; Options (F&amp;O), and Commodities—paired with 100% free API access.However, integrating Java with Shoonya’s order management system (OMS) frequently catches both new and experienced developers off guard. Shifts mandated by the Securities..."
+    "content": "(Comprehensive Shoonya Finvasia Java API Architecture and Authentication Flow)Introduction: Algorithmic Trading with Shoonya (Finvasia) in IndiaAlgorithmic trading across Indian stock exchanges has evolved rapidly over recent years. Quantitative analysts, retail developers, and finance enthusiasts are increasingly transitioning from manual clicking to building programmatic execution engines that interface directly with the National Stock Exchange (NSE), Bombay Stock Exchange (BSE), and Multi Commodity Exchange (MCX).Among Indian discount brokers, Shoonya by Finvasia holds a unique appeal: it offers ₹0 Equity Delivery and capped ₹5/order brokerage (0.03% or ₹5 on Intraday/Futures, flat ₹5 on Options + 18% GST) paired with free API access (note mandatory statutory taxes still apply — see our 207-day backtest on the hidden cost of algo trading).However, integrating Java with..."
   },
   
   {

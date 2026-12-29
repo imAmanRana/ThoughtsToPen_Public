@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://thoughtstopen.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://thoughtstopen.com/" rel="alternate" type="text/html" /><updated>2026-12-28T23:32:41-06:00</updated><id>https://thoughtstopen.com/feed.xml</id><title type="html">Thoughts To Pen</title><subtitle>Turning caffeine into clean Java, systematic trades, compound growth, and questionable life choices.</subtitle><entry><title type="html">The Smith Manoeuvre Explained Simply: Turn Your Canadian Mortgage Tax-Deductible (With Example)</title><link href="https://thoughtstopen.com/smith-manoeuvre-canada-guide/" rel="alternate" type="text/html" title="The Smith Manoeuvre Explained Simply: Turn Your Canadian Mortgage Tax-Deductible (With Example)" /><published>2026-12-28T01:00:00-06:00</published><updated>2026-12-28T01:00:00-06:00</updated><id>https://thoughtstopen.com/smith-manoeuvre-canada-guide</id><content type="html" xml:base="https://thoughtstopen.com/smith-manoeuvre-canada-guide/"><![CDATA[<p><img src="/assets/img/posts/smith-manoeuvre-canada.png" alt="The Smith Manoeuvre Cycle in Canada" />
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://thoughtstopen.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://thoughtstopen.com/" rel="alternate" type="text/html" /><updated>2026-12-29T00:28:10-06:00</updated><id>https://thoughtstopen.com/feed.xml</id><title type="html">Thoughts To Pen</title><subtitle>Turning caffeine into clean Java, systematic trades, compound growth, and questionable life choices.</subtitle><entry><title type="html">The Smith Manoeuvre Explained Simply: Turn Your Canadian Mortgage Tax-Deductible (With Example)</title><link href="https://thoughtstopen.com/smith-manoeuvre-canada-guide/" rel="alternate" type="text/html" title="The Smith Manoeuvre Explained Simply: Turn Your Canadian Mortgage Tax-Deductible (With Example)" /><published>2026-12-28T01:00:00-06:00</published><updated>2026-12-28T01:00:00-06:00</updated><id>https://thoughtstopen.com/smith-manoeuvre-canada-guide</id><content type="html" xml:base="https://thoughtstopen.com/smith-manoeuvre-canada-guide/"><![CDATA[<p><img src="/assets/img/posts/smith-manoeuvre-canada.png" alt="The Smith Manoeuvre Cycle in Canada" />
 <small><em>(The Smith Manoeuvre systematically converts a non-deductible Canadian mortgage into a tax-deductible investment loan over time.)</em></small></p>
 
 <p>If you live in Canada, you probably know a frustrating rule: <strong>the interest you pay on your personal home mortgage is not tax-deductible.</strong> Unlike in the United States, Canadians cannot write off their primary residence mortgage interest on their tax return.</p>
@@ -266,7 +266,354 @@
 
 <hr />
 
-<p>Have a question about the Smith Manoeuvre or want to suggest a topic? Reach out via the <a href="/contact/">Contact</a> page.</p>]]></content><author><name></name></author><category term="personal-finances" /><category term="canada" /><category term="mortgage" /><category term="investing" /><category term="tax-saving" /><category term="smith-manoeuvre" /><summary type="html"><![CDATA[A beginner-friendly guide to the Smith Manoeuvre in Canada. Learn how readvanceable mortgages work, see a step-by-step Year 1 numerical example, CRA rules, and risks.]]></summary></entry><entry><title type="html">High-Frequency Trading &amp;amp; Low-Latency Java: Lock-Free Ring Buffers, Zero-GC, and the LMAX Disruptor</title><link href="https://thoughtstopen.com/low-latency-java-lock-free-ring-buffers-zero-gc/" rel="alternate" type="text/html" title="High-Frequency Trading &amp;amp; Low-Latency Java: Lock-Free Ring Buffers, Zero-GC, and the LMAX Disruptor" /><published>2026-10-18T02:00:00-06:00</published><updated>2026-10-18T02:00:00-06:00</updated><id>https://thoughtstopen.com/low-latency-java-lock-free-ring-buffers-zero-gc</id><content type="html" xml:base="https://thoughtstopen.com/low-latency-java-lock-free-ring-buffers-zero-gc/"><![CDATA[<p>In the hyper-competitive world of quantitative finance, algorithmic trading, and high-frequency market making, speed is not merely an optimization—<strong>it is the business model</strong>.</p>
+<p>Have a question about the Smith Manoeuvre or want to suggest a topic? Reach out via the <a href="/contact/">Contact</a> page.</p>]]></content><author><name></name></author><category term="personal-finances" /><category term="canada" /><category term="mortgage" /><category term="investing" /><category term="tax-saving" /><category term="smith-manoeuvre" /><summary type="html"><![CDATA[A beginner-friendly guide to the Smith Manoeuvre in Canada. Learn how readvanceable mortgages work, see a step-by-step Year 1 numerical example, CRA rules, and risks.]]></summary></entry><entry><title type="html">The “Zero Brokerage” Myth in Indian Algo Trading: The Hidden Cost That Killed a Profitable Strategy</title><link href="https://thoughtstopen.com/zero-brokerage-myth-hidden-cost-algo-trading-india/" rel="alternate" type="text/html" title="The “Zero Brokerage” Myth in Indian Algo Trading: The Hidden Cost That Killed a Profitable Strategy" /><published>2026-12-15T09:00:00-06:00</published><updated>2026-12-15T09:00:00-06:00</updated><id>https://thoughtstopen.com/zero-brokerage-myth-hidden-cost-algo-trading-india</id><content type="html" xml:base="https://thoughtstopen.com/zero-brokerage-myth-hidden-cost-algo-trading-india/"><![CDATA[<blockquote>
+  <p><strong>Editor’s Note &amp; Correction to Our Brokerage Calculator:</strong>
+On our <a href="/indian-brokerage-stt-calculator/">Indian Stock Brokerage &amp; STT Calculator</a>, we previously highlighted Finvasia Shoonya as <strong>“₹0 Brokerage across all segments.”</strong> Following Shoonya’s revised pricing schedule, <strong>Equity Delivery remains <code class="language-plaintext highlighter-rouge">₹0</code>, while Equity Intraday &amp; Futures charge <code class="language-plaintext highlighter-rouge">0.03% per leg</code> (capped at <code class="language-plaintext highlighter-rouge">₹5.00 per leg</code>) and Options charge a flat <code class="language-plaintext highlighter-rouge">₹5.00 per leg</code> (+ 18% GST)</strong>—on top of mandatory Indian statutory taxes (STT, Exchange Charges, Stamp Duty, SEBI fees, and 18% GST). We have audited and updated the calculator and all related broker guides against official 2026 pricing pages.</p>
+</blockquote>
+
+<hr />
+
+<h2 id="1-the-hook-we-built-a-winning-signal-the-bill-still-beat-us">1. The Hook: We Built a Winning Signal. The Bill Still Beat Us.</h2>
+
+<p>When most developers start building an algorithmic trading bot in India, they obsess over:</p>
+<ul>
+  <li>Entry signals, indicators, and multi-timeframe confirmation</li>
+  <li>WebSocket latency and order execution speed</li>
+  <li>Machine learning filters and tick-by-tick data pipelines</li>
+</ul>
+
+<p>Almost nobody starts with the single most brutal number in Indian retail trading:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Friction Ratio (%) = (Total Round-Trip Brokerage + Statutory Taxes) / Average 1R Risk Unit × 100
+</code></pre></div></div>
+
+<p>Here, <strong><code class="language-plaintext highlighter-rouge">1R</code></strong> is your initial <strong>risk unit</strong> on a trade—the rupee amount you lose if your stop-loss gets hit (for example, <code class="language-plaintext highlighter-rouge">Quantity × Stop Distance</code>).</p>
+
+<p>In our <strong>207-trading-day NSE backtest</strong> (February to December 2026), we tested <strong>19 parameter variations</strong> of a disciplined intraday equity momentum strategy with verified Finvasia Shoonya API charges and full Indian regulatory taxes.</p>
+
+<p>The result stopped us in our tracks:</p>
+
+<ul>
+  <li><strong>Before fees (Gross):</strong> Our anchor configuration achieved a <strong>Gross Profit Factor of <code class="language-plaintext highlighter-rouge">1.28</code></strong> overall—and <strong><code class="language-plaintext highlighter-rouge">1.49</code> out-of-sample</strong>. It <em>did</em> have a real, positive market edge.</li>
+  <li><strong>After fees (Net):</strong> <strong>0 out of 19 configurations</strong> finished profitable (<code class="language-plaintext highlighter-rouge">Net PF &gt; 1.0</code>). Even the best run finished negative in <strong>8 out of 10 months</strong>.</li>
+</ul>
+
+<p>The market didn’t beat the bot. <strong>The friction math did.</strong></p>
+
+<hr />
+
+<h2 id="2-the-0-brokerage-illusion-vs-real-algo-trading-math">2. The “₹0 Brokerage” Illusion vs. Real Algo Trading Math</h2>
+
+<p>Open almost any Indian brokerage calculator (including the older version of ours) and type in a neat, textbook example: <strong>Buy 100 shares at <code class="language-plaintext highlighter-rouge">₹1,000</code> and Sell at <code class="language-plaintext highlighter-rouge">₹1,010</code></strong> (<code class="language-plaintext highlighter-rouge">+1.0%</code> move, <code class="language-plaintext highlighter-rouge">₹1,000</code> gross profit, <code class="language-plaintext highlighter-rouge">₹2,01,000</code> total turnover).</p>
+
+<p>Here is how the numbers look side by side:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Component</th>
+      <th style="text-align: center">Calculator View (<code class="language-plaintext highlighter-rouge">₹0</code> Brokerage)</th>
+      <th style="text-align: center">Real API / Algo View (<code class="language-plaintext highlighter-rouge">0.03%</code>, cap <code class="language-plaintext highlighter-rouge">₹5/leg</code>)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">**Total Turnover**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹2,01,000.00</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹2,01,000.00</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Brokerage Fee**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹0.00</code></td>
+      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">₹10.00</code>** (<code class="language-plaintext highlighter-rouge">₹5</code> buy + <code class="language-plaintext highlighter-rouge">₹5</code> sell)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**STT (0.025% on sell)**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹25.25</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹25.25</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Exchange Transaction Charges**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹5.97</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹5.97</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**SEBI Turnover Charges**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹0.20</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹0.20</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Stamp Duty (0.003% on buy)**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹3.00</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹3.00</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**GST (18% on Brokerage + Exch + SEBI)**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹1.11</code></td>
+      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">₹2.91</code>** (<code class="language-plaintext highlighter-rouge">+₹1.80</code> on brokerage)</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Total Taxes &amp; Charges**</td>
+      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">₹35.53</code>**</td>
+      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">₹47.33</code>**</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Breakeven Move Needed**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹0.36 / share</code></td>
+      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">₹0.47 / share</code>**</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Net Profit on <code class="language-plaintext highlighter-rouge">+₹1,000</code> Trade**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">+₹964.47</code></td>
+      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">+₹952.67</code>**</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Looking at that table, it is easy to shrug and say: <em>“Big deal! <code class="language-plaintext highlighter-rouge">₹47.33</code> on a <code class="language-plaintext highlighter-rouge">₹1,000</code> profit is less than <code class="language-plaintext highlighter-rouge">5%</code>. That’s nothing!”</em></p>
+
+<p><strong>That is the exact trap that fools new algo traders.</strong></p>
+
+<p>In real automated intraday trading, you rarely capture a clean <code class="language-plaintext highlighter-rouge">+1.0%</code> winner with zero risk. You trade with <strong>tight, risk-controlled stop-losses</strong>—often <code class="language-plaintext highlighter-rouge">0.30%</code> to <code class="language-plaintext highlighter-rouge">0.50%</code> of the stock price—and your <strong>winners, losers, and breakeven stops all pay the toll every single time</strong>.</p>
+
+<p>If you want to understand how each individual statutory fee is calculated on your contract note, check out our companion breakdown: <a href="/understanding-indian-stock-market-charges-and-stt/">Understanding Indian Stock Market Charges: STT, Stamp Duty, GST, and Brokerage Math</a>.</p>
+
+<hr />
+
+<h2 id="3-real-world-evidence-how-a-128-gross-edge-becomes-a-065-net-loss">3. Real-World Evidence: How a <code class="language-plaintext highlighter-rouge">1.28</code> Gross Edge Becomes a <code class="language-plaintext highlighter-rouge">0.65</code> Net Loss</h2>
+
+<p>Here is what actually happened across <strong>155 filled trades</strong> over 10 months on NSE in our verified backtest—first at <code class="language-plaintext highlighter-rouge">₹25,000</code> capital, and then scaled 4x to <code class="language-plaintext highlighter-rouge">₹1,00,000</code> capital:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Metric</th>
+      <th style="text-align: center"><code class="language-plaintext highlighter-rouge">₹25,000</code> Capital Run</th>
+      <th style="text-align: center"><code class="language-plaintext highlighter-rouge">₹1,00,000</code> Capital Run (<code class="language-plaintext highlighter-rouge">₹48k</code>/trade)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left">**Filled Trades (207 trading days)**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">155</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">155</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Win Rate (Gross)**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">52.9%</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">52.9%</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Average <code class="language-plaintext highlighter-rouge">1R</code> (Risk per Trade)**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹41.11</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">₹173.89</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Average Round-Trip Fee**</td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">~₹11.86</code></td>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">~₹30.60</code></td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Fee as % of <code class="language-plaintext highlighter-rouge">1R</code> (Friction Ratio)**</td>
+      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">28.9%</code>**</td>
+      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">17.6%</code>**</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Gross Profit Factor (Before Fees)**</td>
+      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">1.28</code>**</td>
+      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">1.27</code>**</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Net Profit Factor (After Fees)**</td>
+      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">0.65</code>**</td>
+      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">0.85</code>**</td>
+    </tr>
+    <tr>
+      <td style="text-align: left">**Months Finishing Red**</td>
+      <td style="text-align: center">**8 of 10**</td>
+      <td style="text-align: center">**8 of 10**</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="the-hidden-killer-stop-loss-distance-vs-round-trip-friction">The Hidden Killer: Stop-Loss Distance vs. Round-Trip Friction</h3>
+
+<p>On the <code class="language-plaintext highlighter-rouge">₹1,00,000</code> run (<code class="language-plaintext highlighter-rouge">₹48,000</code> position per trade), an average <code class="language-plaintext highlighter-rouge">1R</code> of <code class="language-plaintext highlighter-rouge">₹173.89</code> means the average stop-loss distance is only:</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Average Stop Distance = ₹173.89 / ₹48,000 = 0.36% of stock price
+</code></pre></div></div>
+
+<p>Meanwhile, <strong>all-in round-trip intraday friction</strong> (STT + exchange fees + stamp duty + GST + API brokerage) is roughly <strong><code class="language-plaintext highlighter-rouge">0.064%</code> of notional value</strong>.</p>
+
+<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>0.064% / 0.36% = 17.6% of every single R surrendered before the trade even moves
+</code></pre></div></div>
+
+<p>And it gets even worse when you add <strong>aggressive breakeven trailing stops</strong>:</p>
+<ul>
+  <li>In one of our experiments, moving the stop-loss to breakeven early pushed our <strong>Gross Profit Factor up to <code class="language-plaintext highlighter-rouge">1.37</code> (and <code class="language-plaintext highlighter-rouge">1.80</code> out-of-sample!)</strong>.</li>
+  <li>Yet <strong>Net Profit Factor actually DROPPED</strong> from <code class="language-plaintext highlighter-rouge">0.65</code> down to <strong><code class="language-plaintext highlighter-rouge">0.59</code></strong>.</li>
+  <li><strong>Why?</strong> Because <code class="language-plaintext highlighter-rouge">49</code> trades exited near <code class="language-plaintext highlighter-rouge">₹0</code> gross profit—and <strong>every single “breakeven” trade was actually a guaranteed fee loss!</strong></li>
+</ul>
+
+<p><img class="mermaid" src="https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IExSXG5BW1wiPGI-R3Jvc3MgRWRnZTwvYj48YnIvPlBGIDEuMjggKCswLjExUiAvIHRyYWRlKVwiXSAtLT4gQltcIjxiPk1pbnVzIEZlZXMgJiBUYXhlczwvYj48YnIvPi0wLjE4UiB0byAtMC4yOVIgcGVyIHRyYWRlXCJdXG5CIC0tPiBDW1wiPGI-TmV0IFJlc3VsdDwvYj48YnIvPlBGIDAuNjUgdG8gMC44NSAoTmVnYXRpdmUpXCJdIiwibWVybWFpZCI6eyJ0aGVtZSI6ImRlZmF1bHQifX0" /></p>
+
+<blockquote>
+  <p><strong>Hard Truth:</strong> Scaling up capital reduces the <em>percentage</em> bite of capped brokerage (<code class="language-plaintext highlighter-rouge">28.9%</code> → <code class="language-plaintext highlighter-rouge">17.6%</code>), <strong>but it does NOT reduce percentage-based statutory taxes (STT, Exchange Transaction Charges, Stamp Duty).</strong> If your strategy relies on tiny intraday moves (<code class="language-plaintext highlighter-rouge">0.3%–0.4%</code> stops), more capital only means paying larger tax bills faster.</p>
+</blockquote>
+
+<h3 id="why-gross-expectancy-collapses-under-high-friction">Why Gross Expectancy Collapses Under High Friction</h3>
+
+<p>For beginners new to <strong>Profit Factor (PF)</strong> and <strong>R-multiples</strong>:</p>
+<ul>
+  <li><strong>Profit Factor</strong> = <code class="language-plaintext highlighter-rouge">Total Gross Profit / Total Gross Loss</code>. A PF of <code class="language-plaintext highlighter-rouge">1.28</code> means for every <code class="language-plaintext highlighter-rouge">₹1.00</code> your losing trades lose, your winning trades make <code class="language-plaintext highlighter-rouge">₹1.28</code> <em>before</em> fees.</li>
+  <li>When fees take <code class="language-plaintext highlighter-rouge">0.18R</code> to <code class="language-plaintext highlighter-rouge">0.29R</code> from <em>every</em> trade (whether you win or lose), your winners shrink by <code class="language-plaintext highlighter-rouge">~0.2R</code> and your losers grow by <code class="language-plaintext highlighter-rouge">~0.2R</code>.</li>
+  <li>That double squeeze flips a healthy <code class="language-plaintext highlighter-rouge">+0.11R</code> average expectancy per trade into a steady <code class="language-plaintext highlighter-rouge">-0.07R</code> to <code class="language-plaintext highlighter-rouge">-0.18R</code> bleed—and compounding does the rest.</li>
+</ul>
+
+<hr />
+
+<h2 id="4-when-you-should-do-algo-trading-and-when-you-should-not">4. When You SHOULD Do Algo Trading (and When You Should NOT)</h2>
+
+<p>Algo trading is an execution multiplier—it multiplies <strong>discipline and speed</strong>, not magic. Here is the honest checklist before you write a single line of execution code:</p>
+
+<h3 id="do-algo-trading-when">Do Algo Trading When:</h3>
+
+<ul>
+  <li><strong>Your Friction Ratio (<code class="language-plaintext highlighter-rouge">Fee / 1R</code>) is <code class="language-plaintext highlighter-rouge">&lt;= 5%–8%</code>:</strong> The average move you capture is dramatically larger than your all-in round-trip cost.</li>
+  <li><strong>Your strategy has real gross expectancy (<code class="language-plaintext highlighter-rouge">Gross PF &gt;= 1.60+</code> for intraday):</strong> It clears taxes, brokerage, <em>and</em> realistic slippage with comfortable room to spare.</li>
+  <li><strong>Your logic is 100% rule-based and repeatable:</strong> Clear entry triggers, position sizing, stop-loss placement, and EOD/exit governance that benefit from zero hesitation.</li>
+  <li><strong>You have validated Out-Of-Sample (OOS):</strong> Never trust a small sample. In our own tests, a parameter combination that showed <code class="language-plaintext highlighter-rouge">OOS Net PF 1.53</code> on 23 trades collapsed to <code class="language-plaintext highlighter-rouge">0.76</code> on 43 trades!</li>
+  <li><strong>You trade lower-friction instruments or wider horizons:</strong>
+    <ul>
+      <li><strong>Multi-day swing setups</strong> with wider stops (<code class="language-plaintext highlighter-rouge">2%–5%+</code>) where costs are a small fraction of <code class="language-plaintext highlighter-rouge">1R</code> (remember to model delivery STT and DP charges!).</li>
+      <li><strong>Lower-friction venues</strong> (such as zero-STT markets) when testing higher-frequency or small-capital ideas.</li>
+    </ul>
+  </li>
+</ul>
+
+<h3 id="do-not-do-algo-trading-when">Do NOT Do Algo Trading When:</h3>
+
+<ul>
+  <li><strong>Your average stop-loss is too tight for your market’s tax structure:</strong> On Indian intraday cash equities (<code class="language-plaintext highlighter-rouge">~0.06%–0.07%</code> round-trip all-in), stops around <code class="language-plaintext highlighter-rouge">0.3%–0.4%</code> mathematically stack the odds against you.</li>
+  <li><strong>You’re trading micro-capital on high-frequency rules:</strong> Fixed per-leg charges and minimum statutory fees eat small <code class="language-plaintext highlighter-rouge">₹25–₹50</code> risk units alive.</li>
+  <li><strong>Your edge depends on “₹0 brokerage” calculators:</strong> Always model realistic API fees, STT, GST, stamp duty, <em>and</em> slippage in your backtest from Day 1.</li>
+  <li><strong>You expect automation to fix a weak manual strategy:</strong> Automating a marginal or negative-expectancy idea only loses money faster and with zero emotional friction to stop you.</li>
+  <li><strong>You’re placing a handful of high-conviction swing trades:</strong> If you only take 2–4 delivery trades a month, <strong>manual execution</strong> is simpler, safer, and saves you from building overnight recovery, GTT orchestration, and broker holdings reconciliation infrastructure before you even prove the idea.</li>
+</ul>
+
+<hr />
+
+<h2 id="5-before-you-code-your-next-bot-the-60-second-viability-gate">5. Before You Code Your Next Bot: The 60-Second Viability Gate</h2>
+
+<p>Run every strategy idea through this sanity check <strong>before</strong> spending weeks engineering API adapters and WebSockets:</p>
+
+<p><img class="mermaid" src="https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IFREXG5TW1wiPGI-MS4gRXN0aW1hdGUgQWxsLUluIFJvdW5kLVRyaXAgQ29zdDwvYj48YnIvPkJyb2tlcmFnZSArIFNUVCArIEV4Y2ggKyBTdGFtcCArIFNFQkkgKyBHU1QgKyBTbGlwcGFnZVwiXSAtLT4gUltcIjxiPjIuIENvbXB1dGUgRnJpY3Rpb24gUmF0aW88L2I-PGJyLz5Sb3VuZC1UcmlwIENvc3Qgw7cgQXZlcmFnZSAxUiBSaXNrIFVuaXRcIl1cblIgLS0-IER7XCI8Yj5GcmljdGlvbiBSYXRpbz88L2I-XCJ9XG5EIC0tPnxcIj4gMTIlXCJ8IFNUT1BbXCI8Yj5TVE9QPC9iPjxici8-V2lkZW4gaG9yaXpvbi9zdG9wcyBvciBjaGFuZ2UgbWFya2V0XCJdXG5EIC0tPnxcIjglIOKAkyAxMiVcInwgV0FSTltcIjxiPkNBVVRJT048L2I-PGJyLz5OZWVkIEdyb3NzIFBGID49IDEuNTArIHRvIHN1cnZpdmVcIl1cbkQgLS0-fFwiPD0gOCVcInwgR09bXCI8Yj5QUk9DRUVEPC9iPjxici8-UnVuIElTL09PUyBiYWNrdGVzdCAoMjAwKyB0cmFkaW5nIGRheXMpXCJdIiwibWVybWFpZCI6eyJ0aGVtZSI6ImRlZmF1bHQifX0" /></p>
+
+<p>To make this concrete, here is a small, self-contained Java helper (<code class="language-plaintext highlighter-rouge">FrictionGate.java</code>) you can drop into any Java backtesting project before wiring up a broker API:</p>
+
+<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kn">package</span> <span class="nn">com.thoughtstopen.algo.cost</span><span class="o">;</span>
+
+<span class="cm">/**
+ * Simple pre-engineering viability gate for Indian intraday equity strategies.
+ * Evaluates all-in round-trip friction against your strategy's average 1R risk unit.
+ */</span>
+<span class="kd">public</span> <span class="kd">final</span> <span class="kd">class</span> <span class="nc">FrictionGate</span> <span class="o">{</span>
+
+    <span class="kd">public</span> <span class="kd">enum</span> <span class="nc">Verdict</span> <span class="o">{</span> <span class="no">GO</span><span class="o">,</span> <span class="no">CAUTION</span><span class="o">,</span> <span class="no">STOP</span> <span class="o">}</span>
+
+    <span class="kd">public</span> <span class="kd">record</span> <span class="nf">Report</span><span class="o">(</span>
+            <span class="kt">double</span> <span class="n">roundTripFee</span><span class="o">,</span>
+            <span class="kt">double</span> <span class="n">riskUnit1R</span><span class="o">,</span>
+            <span class="kt">double</span> <span class="n">frictionRatioPct</span><span class="o">,</span>
+            <span class="nc">Verdict</span> <span class="n">verdict</span>
+    <span class="o">)</span> <span class="o">{}</span>
+
+    <span class="kd">public</span> <span class="kd">static</span> <span class="nc">Report</span> <span class="nf">evaluateIntraday</span><span class="o">(</span>
+            <span class="kt">double</span> <span class="n">entryPrice</span><span class="o">,</span>
+            <span class="kt">double</span> <span class="n">stopDistancePct</span><span class="o">,</span>
+            <span class="kt">int</span> <span class="n">quantity</span><span class="o">,</span>
+            <span class="kt">double</span> <span class="n">apiBrokeragePctPerLeg</span><span class="o">,</span>
+            <span class="kt">double</span> <span class="n">apiBrokerageCapPerLeg</span><span class="o">,</span>
+            <span class="kt">double</span> <span class="n">estimatedSlippagePerRoundTrip</span><span class="o">)</span> <span class="o">{</span>
+
+        <span class="kt">double</span> <span class="n">notional</span> <span class="o">=</span> <span class="n">entryPrice</span> <span class="o">*</span> <span class="n">quantity</span><span class="o">;</span>
+        <span class="kt">double</span> <span class="n">turnover</span> <span class="o">=</span> <span class="n">notional</span> <span class="o">*</span> <span class="mf">2.0</span><span class="o">;</span> <span class="c1">// Buy + Sell (approx at entry price)</span>
+
+        <span class="c1">// 1. API Brokerage (capped per leg)</span>
+        <span class="kt">double</span> <span class="n">legBrokerage</span> <span class="o">=</span> <span class="nc">Math</span><span class="o">.</span><span class="na">min</span><span class="o">(</span><span class="n">apiBrokerageCapPerLeg</span><span class="o">,</span> <span class="n">notional</span> <span class="o">*</span> <span class="n">apiBrokeragePctPerLeg</span><span class="o">);</span>
+        <span class="kt">double</span> <span class="n">brokerage</span> <span class="o">=</span> <span class="n">legBrokerage</span> <span class="o">*</span> <span class="mf">2.0</span><span class="o">;</span>
+
+        <span class="c1">// 2. Mandatory Indian Statutory Charges (NSE Intraday Equity)</span>
+        <span class="kt">double</span> <span class="n">stt</span> <span class="o">=</span> <span class="n">notional</span> <span class="o">*</span> <span class="mf">0.00025</span><span class="o">;</span>            <span class="c1">// 0.025% sell side only</span>
+        <span class="kt">double</span> <span class="n">exchangeCharges</span> <span class="o">=</span> <span class="n">turnover</span> <span class="o">*</span> <span class="mf">0.0000297</span><span class="o">;</span> <span class="c1">// ~0.00297% both sides</span>
+        <span class="kt">double</span> <span class="n">sebiCharges</span> <span class="o">=</span> <span class="n">turnover</span> <span class="o">*</span> <span class="mf">0.000001</span><span class="o">;</span>   <span class="c1">// ₹10 per crore</span>
+        <span class="kt">double</span> <span class="n">stampDuty</span> <span class="o">=</span> <span class="n">notional</span> <span class="o">*</span> <span class="mf">0.00003</span><span class="o">;</span>      <span class="c1">// 0.003% buy side only</span>
+        <span class="kt">double</span> <span class="n">gst</span> <span class="o">=</span> <span class="o">(</span><span class="n">brokerage</span> <span class="o">+</span> <span class="n">exchangeCharges</span> <span class="o">+</span> <span class="n">sebiCharges</span><span class="o">)</span> <span class="o">*</span> <span class="mf">0.18</span><span class="o">;</span>
+
+        <span class="kt">double</span> <span class="n">totalCost</span> <span class="o">=</span> <span class="n">brokerage</span> <span class="o">+</span> <span class="n">stt</span> <span class="o">+</span> <span class="n">exchangeCharges</span> <span class="o">+</span> <span class="n">sebiCharges</span>
+                <span class="o">+</span> <span class="n">stampDuty</span> <span class="o">+</span> <span class="n">gst</span> <span class="o">+</span> <span class="n">estimatedSlippagePerRoundTrip</span><span class="o">;</span>
+
+        <span class="c1">// 3. Risk Unit (1R) and Friction Ratio</span>
+        <span class="kt">double</span> <span class="n">riskUnit1R</span> <span class="o">=</span> <span class="n">notional</span> <span class="o">*</span> <span class="n">stopDistancePct</span><span class="o">;</span>
+        <span class="kt">double</span> <span class="n">frictionRatioPct</span> <span class="o">=</span> <span class="o">(</span><span class="n">totalCost</span> <span class="o">/</span> <span class="n">riskUnit1R</span><span class="o">)</span> <span class="o">*</span> <span class="mf">100.0</span><span class="o">;</span>
+
+        <span class="nc">Verdict</span> <span class="n">verdict</span> <span class="o">=</span> <span class="o">(</span><span class="n">frictionRatioPct</span> <span class="o">&gt;</span> <span class="mf">12.0</span><span class="o">)</span> <span class="o">?</span> <span class="nc">Verdict</span><span class="o">.</span><span class="na">STOP</span>
+                <span class="o">:</span> <span class="o">(</span><span class="n">frictionRatioPct</span> <span class="o">&gt;</span> <span class="mf">8.0</span><span class="o">)</span> <span class="o">?</span> <span class="nc">Verdict</span><span class="o">.</span><span class="na">CAUTION</span>
+                <span class="o">:</span> <span class="nc">Verdict</span><span class="o">.</span><span class="na">GO</span><span class="o">;</span>
+
+        <span class="k">return</span> <span class="k">new</span> <span class="nf">Report</span><span class="o">(</span><span class="n">totalCost</span><span class="o">,</span> <span class="n">riskUnit1R</span><span class="o">,</span> <span class="n">frictionRatioPct</span><span class="o">,</span> <span class="n">verdict</span><span class="o">);</span>
+    <span class="o">}</span>
+
+    <span class="kd">public</span> <span class="kd">static</span> <span class="kt">void</span> <span class="nf">main</span><span class="o">(</span><span class="nc">String</span><span class="o">[]</span> <span class="n">args</span><span class="o">)</span> <span class="o">{</span>
+        <span class="c1">// Case A: Tight 0.36% intraday stop on ₹48,000 position (Shoonya API: 0.03% cap ₹5/leg)</span>
+        <span class="nc">Report</span> <span class="n">tight</span> <span class="o">=</span> <span class="n">evaluateIntraday</span><span class="o">(</span><span class="mf">1000.0</span><span class="o">,</span> <span class="mf">0.0036</span><span class="o">,</span> <span class="mi">48</span><span class="o">,</span> <span class="mf">0.0003</span><span class="o">,</span> <span class="mf">5.0</span><span class="o">,</span> <span class="mf">0.0</span><span class="o">);</span>
+        <span class="nc">System</span><span class="o">.</span><span class="na">out</span><span class="o">.</span><span class="na">printf</span><span class="o">(</span><span class="s">"Tight 0.36%% stop  -&gt; Fee: ₹%.2f | 1R: ₹%.2f | Friction: %.1f%% | %s%n"</span><span class="o">,</span>
+                <span class="n">tight</span><span class="o">.</span><span class="na">roundTripFee</span><span class="o">(),</span> <span class="n">tight</span><span class="o">.</span><span class="na">riskUnit1R</span><span class="o">(),</span> <span class="n">tight</span><span class="o">.</span><span class="na">frictionRatioPct</span><span class="o">(),</span> <span class="n">tight</span><span class="o">.</span><span class="na">verdict</span><span class="o">());</span>
+
+        <span class="c1">// Case B: Wider 1.50% stop on ₹48,000 position</span>
+        <span class="nc">Report</span> <span class="n">wide</span> <span class="o">=</span> <span class="n">evaluateIntraday</span><span class="o">(</span><span class="mf">1000.0</span><span class="o">,</span> <span class="mf">0.0150</span><span class="o">,</span> <span class="mi">48</span><span class="o">,</span> <span class="mf">0.0003</span><span class="o">,</span> <span class="mf">5.0</span><span class="o">,</span> <span class="mf">0.0</span><span class="o">);</span>
+        <span class="nc">System</span><span class="o">.</span><span class="na">out</span><span class="o">.</span><span class="na">printf</span><span class="o">(</span><span class="s">"Wide  1.50%% stop  -&gt; Fee: ₹%.2f | 1R: ₹%.2f | Friction: %.1f%% | %s%n"</span><span class="o">,</span>
+                <span class="n">wide</span><span class="o">.</span><span class="na">roundTripFee</span><span class="o">(),</span> <span class="n">wide</span><span class="o">.</span><span class="na">riskUnit1R</span><span class="o">(),</span> <span class="n">wide</span><span class="o">.</span><span class="na">frictionRatioPct</span><span class="o">(),</span> <span class="n">wide</span><span class="o">.</span><span class="na">verdict</span><span class="o">());</span>
+    <span class="o">}</span>
+<span class="o">}</span>
+</code></pre></div></div>
+
+<p>When you run that small check, you immediately see why <strong>stop width</strong> changes everything:</p>
+<ul>
+  <li>On a <strong>0.36% stop</strong>, the round-trip bill alone consumes <strong>~18% of <code class="language-plaintext highlighter-rouge">1R</code></strong> → <strong><code class="language-plaintext highlighter-rouge">STOP</code></strong>.</li>
+  <li>On a <strong>1.50% stop</strong>, the exact same trade pays <strong>~4.3% of <code class="language-plaintext highlighter-rouge">1R</code></strong> → <strong><code class="language-plaintext highlighter-rouge">GO</code></strong> (proceed to full out-of-sample backtesting).</li>
+</ul>
+
+<blockquote>
+  <p><strong>Tip:</strong> A backtest that says <strong><code class="language-plaintext highlighter-rouge">NO_GO</code></strong> before you risk real money isn’t a failure—it is the highest-ROI code you will ever write. Our harness saved us from scaling a structurally negative setup and caught overfitting before live capital could take the hit.</p>
+</blockquote>
+
+<hr />
+
+<h2 id="6-how-we-are-fixing-our-tools--guides">6. How We Are Fixing Our Tools &amp; Guides</h2>
+
+<p>To keep ThoughtsToPen transparent and accurate for fellow developers and retail algo traders, we have updated:</p>
+
+<ol>
+  <li><strong><a href="/indian-brokerage-stt-calculator/">Indian Stock Brokerage &amp; STT Calculator</a>:</strong> Re-verified all 6 brokers against official 2026 tariff pages (including Shoonya’s ₹5-cap schedule, Angel One’s post-promo 0.1% / ₹20 min ₹5 rate, and Union Budget 2026 F&amp;O STT hikes), added the Reality Check banner, and added a contract-note verification footnote.</li>
+  <li><strong><a href="/understanding-indian-stock-market-charges-and-stt/">Understanding Indian Stock Market Charges &amp; STT</a>:</strong> Updated STT rates for Union Budget 2026 (Futures <code class="language-plaintext highlighter-rouge">0.05%</code>, Options <code class="language-plaintext highlighter-rouge">0.15%</code>) and aligned the Java <code class="language-plaintext highlighter-rouge">BrokerageEngine</code> example with Shoonya’s revised ₹5-cap schedule.</li>
+  <li><strong><a href="/best-algo-trading-apis-india-comparison/">Best Algo Trading APIs in India</a> &amp; <a href="/getting-started-algo-trading-india-shoonya/">Beginner’s Roadmap with Shoonya</a>:</strong> Audited all broker pricing, API subscription tiers (Zerodha <code class="language-plaintext highlighter-rouge">₹500/mo</code> Connect, DhanHQ <code class="language-plaintext highlighter-rouge">₹499/mo</code> Data API, FYERS Prime <code class="language-plaintext highlighter-rouge">₹499/mo</code>), rate limits, and statutory tax notes.</li>
+</ol>
+
+<p>Always verify your broker’s latest contract note tariff and run your own out-of-sample friction check before deploying live capital.</p>
+
+<hr />
+
+<h2 id="related-reading--next-steps">Related Reading &amp; Next Steps</h2>
+
+<ul>
+  <li><a href="/indian-brokerage-stt-calculator/">Indian Stock Brokerage &amp; STT Calculator</a> — Run interactive tax and breakeven calculations across NSE brokers.</li>
+  <li><a href="/understanding-indian-stock-market-charges-and-stt/">Understanding Indian Stock Market Charges: STT, Stamp Duty, GST, and Brokerage Math</a> — Full statutory tax breakdown and Java <code class="language-plaintext highlighter-rouge">BrokerageEngine</code> implementation.</li>
+  <li><a href="/best-algo-trading-apis-india-comparison/">Best Algo Trading APIs in India (2026): In-Depth Comparison</a> — Compare Shoonya, Zerodha, Angel One, Dhan, Upstox, and Fyers.</li>
+  <li><a href="/getting-started-algo-trading-india-shoonya/">Getting Started with Algo Trading in India with Shoonya API</a> — Beginner’s roadmap, OAuth setup, and paper-trading checklist.</li>
+</ul>
+
+<p>If you have audited your own contract notes and discovered surprising API or statutory fee drags, share your numbers in the comments or reach out via our <a href="/contact/">Contact Us page</a>.</p>]]></content><author><name></name></author><category term="algorithmic-trading" /><category term="stock-market-india" /><category term="finvasia-shoonya" /><category term="trading" /><category term="shoonya-api" /><category term="personal-finances" /><category term="investing" /><category term="nse" /><summary type="html"><![CDATA[Why a profitable NSE strategy (Gross PF 1.28) lost in 8 of 10 months after fees. Uncovering Shoonya API brokerage, statutory taxes, and the Friction Ratio.]]></summary></entry><entry><title type="html">High-Frequency Trading &amp;amp; Low-Latency Java: Lock-Free Ring Buffers, Zero-GC, and the LMAX Disruptor</title><link href="https://thoughtstopen.com/low-latency-java-lock-free-ring-buffers-zero-gc/" rel="alternate" type="text/html" title="High-Frequency Trading &amp;amp; Low-Latency Java: Lock-Free Ring Buffers, Zero-GC, and the LMAX Disruptor" /><published>2026-10-18T02:00:00-06:00</published><updated>2026-10-18T02:00:00-06:00</updated><id>https://thoughtstopen.com/low-latency-java-lock-free-ring-buffers-zero-gc</id><content type="html" xml:base="https://thoughtstopen.com/low-latency-java-lock-free-ring-buffers-zero-gc/"><![CDATA[<p>In the hyper-competitive world of quantitative finance, algorithmic trading, and high-frequency market making, speed is not merely an optimization—<strong>it is the business model</strong>.</p>
 
 <p>When a price disparity appears between two exchanges (such as the National Stock Exchange of India and the Bombay Stock Exchange, or between CME and Eurex futures), the participant who submits and matches their order first captures the profit. The firm that arrives just 10 microseconds later experiences adverse selection, slippage, and trading losses.</p>
 
@@ -1745,10 +2092,10 @@ If you invoke <code class="language-plaintext highlighter-rouge">executor.submit
       </select>
 
       <select id="calc-broker" onchange="calculateBrokerage()" style="padding: 8px 12px; border-radius: 6px; border: 1px solid var(--border-color, #cbd5e1); background: var(--bg-surface, #ffffff); color: var(--text-primary, #0f172a); font-weight: 600; cursor: pointer;">
-        <option value="shoonya" selected="">Finvasia Shoonya (₹0 Free)</option>
+        <option value="shoonya" selected="">Finvasia Shoonya (₹0 Del / 0.03% cap ₹5)</option>
         <option value="zerodha">Zerodha (₹0 Free Delivery)</option>
-        <option value="groww">Groww (0.05% or ₹20 max)</option>
-        <option value="angelone">Angel One (₹0 Free Delivery)</option>
+        <option value="groww">Groww (0.1% or ₹20 max, min ₹5)</option>
+        <option value="angelone">Angel One (0.1% or ₹20 max, min ₹5*)</option>
         <option value="upstox">Upstox (2.5% or ₹20 max)</option>
         <option value="dhan">Dhan (₹0 Free Delivery)</option>
       </select>
@@ -1795,7 +2142,12 @@ If you invoke <code class="language-plaintext highlighter-rouge">executor.submit
   </div>
 
   <!-- Shoonya Savings Callout -->
-  <div id="res-shoonya-savings" style="background: rgba(59, 130, 246, 0.08); border: 1px solid rgba(59, 130, 246, 0.3); border-radius: 8px; padding: 14px 18px; margin-bottom: 24px; color: #1e40af; font-size: 0.95rem;"></div>
+  <div id="res-shoonya-savings" style="background: rgba(59, 130, 246, 0.08); border: 1px solid rgba(59, 130, 246, 0.3); border-radius: 8px; padding: 14px 18px; margin-bottom: 16px; color: #1e40af; font-size: 0.95rem;"></div>
+
+  <!-- Algo / API Trading Reality Check Banner -->
+  <div style="background: rgba(245, 158, 11, 0.08); border: 1px solid rgba(245, 158, 11, 0.35); border-left: 5px solid #f59e0b; border-radius: 8px; padding: 14px 18px; margin-bottom: 24px; color: var(--text-color, #334155); font-size: 0.93rem; line-height: 1.6;">
+    <strong>⚠️ Pricing &amp; Statutory Tax Update (December 2026):</strong> All broker tariffs above are now aligned with official 2026 broker pricing pages — including <strong>Shoonya's revised ₹5-cap schedule</strong> (₹0 Delivery, 0.03% or ₹5/order Intraday &amp; Futures, Flat ₹5 Options), <strong>Angel One's post-promo 0.1% / ₹20 (min ₹5)</strong> rate, and <strong>Union Budget 2026 F&amp;O STT hikes</strong> (Futures 0.05%, Options 0.15% on sell premium, effective April 1, 2026). Even with low brokerage, statutory taxes alone can consume <strong>15%–30% of your risk unit</strong> on tight intraday stop-losses. Read our 207-day backtest breakdown: <a href="/zero-brokerage-myth-hidden-cost-algo-trading-india/" style="font-weight: 700; text-decoration: underline; color: #b45309;">The "Zero Brokerage" Myth in Indian Algo Trading →</a>
+  </div>
 
   <!-- Detailed Tax Breakdown Table -->
   <div style="overflow-x: auto;">
@@ -1872,6 +2224,9 @@ If you invoke <code class="language-plaintext highlighter-rouge">executor.submit
         </tbody>
       </table>
     </div>
+    <p style="margin: 10px 0 0 0; font-size: 0.82rem; color: var(--text-muted, #64748b); font-style: italic; line-height: 1.5;">
+      *Angel One offers ₹0 brokerage up to ₹500 for the first 30 days on new accounts; standard post-promo rates are shown above (lower of 0.1% or ₹20, min ₹5 for Equity Delivery/Intraday; flat ₹20 for F&amp;O). Delivery DP charges and future broker tariff revisions are excluded. Always verify your broker's latest contract note before live algorithmic deployment.
+    </p>
   </div>
 
 </div>
@@ -1890,11 +2245,11 @@ If you invoke <code class="language-plaintext highlighter-rouge">executor.submit
   </div>
   <div style="padding: 18px; background: var(--bg-surface, #ffffff); border: 1px solid var(--border-color, #e2e8f0); border-radius: 8px;">
     <h4 style="margin: 0 0 6px 0; font-size: 1.05rem; color: var(--text-primary, #0f172a);">⚖️ Side-by-Side Broker Comparison</h4>
-    <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted, #64748b); line-height: 1.5;">Compare Finvasia Shoonya's ₹0 zero-brokerage model against ₹20-per-order discount brokers across Intraday and F&amp;O segments.</p>
+    <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted, #64748b); line-height: 1.5;">Compare Finvasia Shoonya's ₹5-cap pricing (₹0 Delivery, 0.03% cap ₹5 Intraday/Futures, ₹5 Options) against ₹20-per-order brokers across every segment.</p>
   </div>
   <div style="padding: 18px; background: var(--bg-surface, #ffffff); border: 1px solid var(--border-color, #e2e8f0); border-radius: 8px;">
     <h4 style="margin: 0 0 6px 0; font-size: 1.05rem; color: var(--text-primary, #0f172a);">📜 100% Statutory Alignment</h4>
-    <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted, #64748b); line-height: 1.5;">Updated for the latest Union Budget STT revisions, NSE transaction slabs, SEBI turnover fees, and state stamp duty schedules.</p>
+    <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted, #64748b); line-height: 1.5;">Updated for Union Budget 2026 F&amp;O STT rates (effective April 1, 2026: Futures 0.05%, Options 0.15%), NSE true-to-label transaction charges, SEBI fees, and stamp duty.</p>
   </div>
   <div style="padding: 18px; background: var(--bg-surface, #ffffff); border: 1px solid var(--border-color, #e2e8f0); border-radius: 8px;">
     <h4 style="margin: 0 0 6px 0; font-size: 1.05rem; color: var(--text-primary, #0f172a);">⚡ Client-Side &amp; Private</h4>
@@ -1964,13 +2319,13 @@ If you invoke <code class="language-plaintext highlighter-rouge">executor.submit
     </tr>
     <tr>
       <td style="text-align: left">**Futures (Equity &amp; Index)**</td>
-      <td style="text-align: left">**0.02% (20 bps)**</td>
+      <td style="text-align: left">**0.05% (50 bps)** *(raised from 0.02%, eff. Apr 1, 2026)*</td>
       <td style="text-align: left">Total Contract Turnover</td>
       <td style="text-align: left">**Sell Side Only**</td>
     </tr>
     <tr>
       <td style="text-align: left">**Options (Equity &amp; Index)**</td>
-      <td style="text-align: left">**0.10% (100 bps)**</td>
+      <td style="text-align: left">**0.15% (150 bps)** *(raised from 0.10%, eff. Apr 1, 2026)*</td>
       <td style="text-align: left">**Premium Turnover** (Premium × Qty)</td>
       <td style="text-align: left">**Sell Side Only**</td>
     </tr>
@@ -1979,7 +2334,7 @@ If you invoke <code class="language-plaintext highlighter-rouge">executor.submit
 
 <blockquote>
   <p>[!IMPORTANT]
-<strong>Options STT Clarification</strong>: In options trading, STT is calculated <strong>strictly on the traded option premium</strong>, NOT on the underlying strike price. For example, selling 1 lot (75 qty) of Nifty Call options at ₹100 premium generates a premium turnover of 75 × ₹100 = ₹7,500. The STT at 0.1% is ₹7.50.</p>
+<strong>Options STT Clarification (Union Budget 2026)</strong>: In options trading, STT is calculated <strong>strictly on the traded option premium</strong>, NOT on the underlying strike price. Under Union Budget 2026 (effective April 1, 2026), selling 1 lot (75 qty) of Nifty Call options at ₹100 premium generates a premium turnover of 75 × ₹100 = ₹7,500. The STT at <strong>0.15%</strong> is <strong>₹11.25</strong> (up from ₹7.50 previously). Options exercised at expiry also attract 0.15% on intrinsic value.</p>
 </blockquote>
 
 <hr />
@@ -2033,7 +2388,7 @@ If you invoke <code class="language-plaintext highlighter-rouge">executor.submit
 
 <hr />
 
-<h2 id="discount-brokers-vs-true-zero-brokerage-the-annual-impact">Discount Brokers vs. True Zero-Brokerage: The Annual Impact</h2>
+<h2 id="20order-discount-brokers-vs-5-cap-pricing-the-annual-impact">₹20/Order Discount Brokers vs. ₹5-Cap Pricing: The Annual Impact</h2>
 
 <p>Most modern discount brokers (Zerodha, Groww, Angel One) charge:</p>
 <ul>
@@ -2041,15 +2396,19 @@ If you invoke <code class="language-plaintext highlighter-rouge">executor.submit
   <li>Flat ₹20 per executed order for Futures &amp; Options.</li>
 </ul>
 
-<p>In contrast, zero-brokerage brokers like <strong>Finvasia Shoonya</strong> charge <strong>₹0 brokerage</strong> across Cash Delivery, Intraday, Futures, and Options.</p>
+<p>In contrast, <strong>Finvasia Shoonya</strong>—formerly known for all-zero brokerage—now offers <strong>₹0 on Equity Delivery</strong>, <strong><code class="language-plaintext highlighter-rouge">0.03% or ₹5.00/order</code> (whichever is lower) on Intraday &amp; Futures</strong>, and <strong>flat <code class="language-plaintext highlighter-rouge">₹5.00/order</code> on Options</strong> (+ 18% GST).</p>
+
+<blockquote>
+  <p><strong>Pricing Update (December 2026):</strong> Note that Shoonya’s ₹5-cap applies across its revised pricing schedule (not just API orders), on top of mandatory statutory taxes (STT, Exchange Charges, Stamp Duty, SEBI fees, and GST). Even more critically, statutory taxes alone can wipe out tight intraday stop-losses. Read our full 207-day backtest breakdown: <strong><a href="/zero-brokerage-myth-hidden-cost-algo-trading-india/">The “Zero Brokerage” Myth in Indian Algo Trading →</a></strong>.</p>
+</blockquote>
 
 <h3 id="concrete-example-5-options-trades-per-day">Concrete Example: 5 Options Trades Per Day</h3>
 
 <p>Assume an active derivative trader executes 5 round-trip option trades (10 executed orders: 5 buys, 5 sells) daily over 250 trading sessions per year:</p>
 
-<p><img class="mermaid" src="https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IExSXG5zdWJncmFwaCBBbm51YWxfQ29zdF9Db21wYXJpc29uW1wiPGI-QW5udWFsIEJyb2tlcmFnZSBQYWlkICg1IFJvdW5kIFRyaXBzIC8gRGF5KTwvYj5cIl1cbmRpcmVjdGlvbiBUQlxuQjFbXCI8Yj5aZXJvZGhhIC8gR3Jvd3cgLyBBbmdlbCBPbmU8L2I-PGJyLz4xMCBvcmRlcnMvZGF5IMOXIOKCuTIwID0g4oK5MjAwL2RheTxici8-MjUwIGRheXMgw5cg4oK5MjAwID0gPGI-4oK5NTAsMDAwIEJyb2tlcmFnZTwvYj48YnIvPisgMTglIEdTVCA9IDxiPuKCuTU5LDAwMCBUb3RhbCBPdXQtb2YtUG9ja2V0PC9iPlwiXVxuQjJbXCI8Yj5GaW52YXNpYSBTaG9vbnlhPC9iPjxici8-MTAgb3JkZXJzL2RheSDDlyDigrkwID0g4oK5MC9kYXk8YnIvPjI1MCBkYXlzIMOXIOKCuTAgPSA8Yj7igrkwIEJyb2tlcmFnZTwvYj48YnIvPisgMTglIEdTVCBvbiDigrkwID0gPGI-4oK5MCBUb3RhbCBPdXQtb2YtUG9ja2V0PC9iPlwiXVxuZW5kXG5CMSAtLiBcIkRpcmVjdCBBbm51YWwgU2F2aW5nc1wiIC4tPiBCMiIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0In19" /></p>
+<p><img class="mermaid" src="https://mermaid.ink/svg/eyJjb2RlIjoiZmxvd2NoYXJ0IExSXG5zdWJncmFwaCBBbm51YWxfQ29zdF9Db21wYXJpc29uW1wiPGI-QW5udWFsIEJyb2tlcmFnZSBQYWlkICg1IFJvdW5kIFRyaXBzIC8gRGF5KTwvYj5cIl1cbmRpcmVjdGlvbiBUQlxuQjFbXCI8Yj5aZXJvZGhhIC8gR3Jvd3cgLyBBbmdlbCBPbmU8L2I-PGJyLz4xMCBvcmRlcnMvZGF5IMOXIOKCuTIwID0g4oK5MjAwL2RheTxici8-MjUwIGRheXMgw5cg4oK5MjAwID0gPGI-4oK5NTAsMDAwIEJyb2tlcmFnZTwvYj48YnIvPisgMTglIEdTVCA9IDxiPuKCuTU5LDAwMCBUb3RhbCBPdXQtb2YtUG9ja2V0PC9iPlwiXVxuQjJbXCI8Yj5GaW52YXNpYSBTaG9vbnlhPC9iPjxici8-MTAgb3JkZXJzL2RheSDDlyDigrk1ID0g4oK5NTAvZGF5PGJyLz4yNTAgZGF5cyDDlyDigrk1MCA9IDxiPuKCuTEyLDUwMCBCcm9rZXJhZ2U8L2I-PGJyLz4rIDE4JSBHU1QgPSA8Yj7igrkxNCw3NTAgVG90YWwgT3V0LW9mLVBvY2tldDwvYj5cIl1cbmVuZFxuQjEgLS4gXCJEaXJlY3QgQW5udWFsIFNhdmluZ3NcIiAuLT4gQjIiLCJtZXJtYWlkIjp7InRoZW1lIjoiZGVmYXVsdCJ9fQ" /></p>
 
-<p>By eliminating brokerage fees, an algorithmic options trader saves <strong>₹59,000 each year</strong> in non-statutory overhead, regardless of whether their trading strategies finish positive or negative.</p>
+<p>By capping brokerage at ₹5/order relative to ₹20/order flat brokers, an active options trader saves <strong>₹44,250/year</strong> in non-statutory overhead (₹59,000 − ₹14,750 incl. 18% GST). However, <strong>always verify your broker’s latest contract note</strong> and model STT, exchange fees, stamp duty, GST, and brokerage in your backtests.</p>
 
 <hr />
 
@@ -2103,22 +2462,28 @@ If you invoke <code class="language-plaintext highlighter-rouge">executor.submit
         <span class="kt">double</span> <span class="n">totalTurnover</span> <span class="o">=</span> <span class="n">buyTurnover</span> <span class="o">+</span> <span class="n">sellTurnover</span><span class="o">;</span>
         <span class="kt">double</span> <span class="n">grossPnl</span> <span class="o">=</span> <span class="n">sellTurnover</span> <span class="o">-</span> <span class="n">buyTurnover</span><span class="o">;</span>
 
-        <span class="c1">// 1. Brokerage</span>
+        <span class="c1">// 1. Brokerage (Updated December 2026 tariffs)</span>
         <span class="kt">double</span> <span class="n">brokerage</span> <span class="o">=</span> <span class="mf">0.0</span><span class="o">;</span>
         <span class="k">if</span> <span class="o">(</span><span class="n">broker</span> <span class="o">==</span> <span class="nc">Broker</span><span class="o">.</span><span class="na">ZERODHA_DISCOUNT</span><span class="o">)</span> <span class="o">{</span>
-            <span class="k">if</span> <span class="o">(</span><span class="n">segment</span> <span class="o">==</span> <span class="nc">Segment</span><span class="o">.</span><span class="na">INTRADAY</span><span class="o">)</span> <span class="o">{</span>
+            <span class="k">if</span> <span class="o">(</span><span class="n">segment</span> <span class="o">==</span> <span class="nc">Segment</span><span class="o">.</span><span class="na">INTRADAY</span> <span class="o">||</span> <span class="n">segment</span> <span class="o">==</span> <span class="nc">Segment</span><span class="o">.</span><span class="na">FUTURES</span><span class="o">)</span> <span class="o">{</span>
                 <span class="n">brokerage</span> <span class="o">=</span> <span class="nc">Math</span><span class="o">.</span><span class="na">min</span><span class="o">(</span><span class="mf">20.0</span><span class="o">,</span> <span class="n">buyTurnover</span> <span class="o">*</span> <span class="mf">0.0003</span><span class="o">)</span> <span class="o">+</span> <span class="nc">Math</span><span class="o">.</span><span class="na">min</span><span class="o">(</span><span class="mf">20.0</span><span class="o">,</span> <span class="n">sellTurnover</span> <span class="o">*</span> <span class="mf">0.0003</span><span class="o">);</span>
-            <span class="o">}</span> <span class="k">else</span> <span class="k">if</span> <span class="o">(</span><span class="n">segment</span> <span class="o">==</span> <span class="nc">Segment</span><span class="o">.</span><span class="na">FUTURES</span> <span class="o">||</span> <span class="n">segment</span> <span class="o">==</span> <span class="nc">Segment</span><span class="o">.</span><span class="na">OPTIONS</span><span class="o">)</span> <span class="o">{</span>
+            <span class="o">}</span> <span class="k">else</span> <span class="k">if</span> <span class="o">(</span><span class="n">segment</span> <span class="o">==</span> <span class="nc">Segment</span><span class="o">.</span><span class="na">OPTIONS</span><span class="o">)</span> <span class="o">{</span>
                 <span class="n">brokerage</span> <span class="o">=</span> <span class="mf">40.0</span><span class="o">;</span> <span class="c1">// ₹20 buy + ₹20 sell</span>
             <span class="o">}</span>
-        <span class="o">}</span> <span class="c1">// Shoonya is 0.0 across all segments</span>
+        <span class="o">}</span> <span class="k">else</span> <span class="k">if</span> <span class="o">(</span><span class="n">broker</span> <span class="o">==</span> <span class="nc">Broker</span><span class="o">.</span><span class="na">SHOONYA_ZERO</span><span class="o">)</span> <span class="o">{</span>
+            <span class="k">if</span> <span class="o">(</span><span class="n">segment</span> <span class="o">==</span> <span class="nc">Segment</span><span class="o">.</span><span class="na">INTRADAY</span> <span class="o">||</span> <span class="n">segment</span> <span class="o">==</span> <span class="nc">Segment</span><span class="o">.</span><span class="na">FUTURES</span><span class="o">)</span> <span class="o">{</span>
+                <span class="n">brokerage</span> <span class="o">=</span> <span class="nc">Math</span><span class="o">.</span><span class="na">min</span><span class="o">(</span><span class="mf">5.0</span><span class="o">,</span> <span class="n">buyTurnover</span> <span class="o">*</span> <span class="mf">0.0003</span><span class="o">)</span> <span class="o">+</span> <span class="nc">Math</span><span class="o">.</span><span class="na">min</span><span class="o">(</span><span class="mf">5.0</span><span class="o">,</span> <span class="n">sellTurnover</span> <span class="o">*</span> <span class="mf">0.0003</span><span class="o">);</span>
+            <span class="o">}</span> <span class="k">else</span> <span class="k">if</span> <span class="o">(</span><span class="n">segment</span> <span class="o">==</span> <span class="nc">Segment</span><span class="o">.</span><span class="na">OPTIONS</span><span class="o">)</span> <span class="o">{</span>
+                <span class="n">brokerage</span> <span class="o">=</span> <span class="mf">10.0</span><span class="o">;</span> <span class="c1">// ₹5 buy + ₹5 sell</span>
+            <span class="o">}</span>
+        <span class="o">}</span>
 
-        <span class="c1">// 2. STT</span>
+        <span class="c1">// 2. STT (Union Budget 2026, F&amp;O rates effective Apr 1, 2026)</span>
         <span class="kt">double</span> <span class="n">stt</span> <span class="o">=</span> <span class="k">switch</span> <span class="o">(</span><span class="n">segment</span><span class="o">)</span> <span class="o">{</span>
             <span class="k">case</span> <span class="no">DELIVERY</span> <span class="o">-&gt;</span> <span class="n">totalTurnover</span> <span class="o">*</span> <span class="mf">0.001</span><span class="o">;</span> <span class="c1">// 0.1% buy &amp; sell</span>
             <span class="k">case</span> <span class="no">INTRADAY</span> <span class="o">-&gt;</span> <span class="n">sellTurnover</span> <span class="o">*</span> <span class="mf">0.00025</span><span class="o">;</span> <span class="c1">// 0.025% sell</span>
-            <span class="k">case</span> <span class="no">FUTURES</span> <span class="o">-&gt;</span> <span class="n">sellTurnover</span> <span class="o">*</span> <span class="mf">0.0002</span><span class="o">;</span>  <span class="c1">// 0.02% sell</span>
-            <span class="k">case</span> <span class="no">OPTIONS</span> <span class="o">-&gt;</span> <span class="n">sellTurnover</span> <span class="o">*</span> <span class="mf">0.001</span><span class="o">;</span>   <span class="c1">// 0.1% on premium sell</span>
+            <span class="k">case</span> <span class="no">FUTURES</span> <span class="o">-&gt;</span> <span class="n">sellTurnover</span> <span class="o">*</span> <span class="mf">0.0005</span><span class="o">;</span>  <span class="c1">// 0.05% sell</span>
+            <span class="k">case</span> <span class="no">OPTIONS</span> <span class="o">-&gt;</span> <span class="n">sellTurnover</span> <span class="o">*</span> <span class="mf">0.0015</span><span class="o">;</span>  <span class="c1">// 0.15% on premium sell</span>
         <span class="o">};</span>
 
         <span class="c1">// 3. Exchange Charges (NSE)</span>
@@ -3486,819 +3851,4 @@ The object is instantiated inside the method, used only within that method’s e
 
 <p>If you have questions about tuning JVM performance flags or JIT diagnostic traces for your systems, reach out via our <a href="/contact/">Contact Page</a>.</p>
 
-<p>Found this breakdown valuable? Consider supporting our technical research via the <strong>Buy Me a Coffee</strong> link on the <a href="/about/">About page</a>! ☕</p>]]></content><author><name></name></author><category term="programming" /><category term="java" /><category term="jvm" /><category term="performance" /><category term="compilers" /><category term="optimization" /><summary type="html"><![CDATA[Comprehensive deep dive into the JVM JIT compiler. Understand Tiered Compilation (Levels 0–4), Escape Analysis, Scalar Replacement, and Inlining with runnable benchmarks.]]></summary></entry><entry><title type="html">Streaming Real-Time Stock Market Data with Shoonya API and Java: Complete WebSocket Guide</title><link href="https://thoughtstopen.com/shoonya-java-websocket-live-streaming-guide/" rel="alternate" type="text/html" title="Streaming Real-Time Stock Market Data with Shoonya API and Java: Complete WebSocket Guide" /><published>2026-09-02T20:30:00-06:00</published><updated>2026-09-02T20:30:00-06:00</updated><id>https://thoughtstopen.com/shoonya-java-websocket-live-streaming-guide</id><content type="html" xml:base="https://thoughtstopen.com/shoonya-java-websocket-live-streaming-guide/"><![CDATA[<p><img src="/assets/img/posts/shoonya-websocket-java-market-data.png" alt="Shoonya WebSocket Market Data Streaming in Java" />
-<small><em>(Architectural blueprint of real-time market data streaming using Shoonya WebSocket API in Java)</em></small>
-<br />
-<small><em>(Image generated by AI)</em></small></p>
-
-<h2 id="introduction-why-websockets-matter-for-algorithmic-trading">Introduction: Why WebSockets Matter for Algorithmic Trading</h2>
-
-<p>In financial markets, timing is everything. On Indian stock exchanges like the <strong>NSE (National Stock Exchange)</strong> and <strong>BSE (Bombay Stock Exchange)</strong>, stock prices, order book depths, and trade volumes fluctuate hundreds of times per second.</p>
-
-<p>If you are developing an algorithmic trading system, you need access to these live price changes—known as <strong>market ticks</strong>—as quickly and reliably as possible.</p>
-
-<p>Many developers starting their algorithmic trading journey begin by repeatedly querying REST API endpoints (a technique called <strong>polling</strong>):</p>
-
-<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>+--------------------------------------------------------------------------------+
-|                          REST POLLING VS. WEBSOCKETS                           |
-+--------------------------------------------------------------------------------+
-|                                                                                |
-|  1. REST Polling (High Overhead, High Latency)                                 |
-|     Client  ---&gt; HTTP GET /quote?symbol=RELIANCE ---&gt; Broker (New TCP)         |
-|     Client  &lt;--- 200 OK {"lp": 1308.00} &lt;------------ Broker (Tear Down TCP)   |
-|     (Repeated every second: high network overhead, broker rate limits hit!)    |
-|                                                                                |
-|  2. WebSocket Streaming (Zero Overhead, Sub-Millisecond Latency)               |
-|     Client  ---&gt; Single TCP Handshake (HTTP 101 Upgrade) ---&gt; Broker           |
-|     Client  &lt;=== Persistent Full-Duplex Bi-directional Stream ====&gt; Broker     |
-|     Broker  ---&gt; Push Tick 1 (LTP: 1308.00) ----------------&gt; Client           |
-|     Broker  ---&gt; Push Tick 2 (LTP: 1308.05) ----------------&gt; Client           |
-|     Broker  ---&gt; Push Tick 3 (LTP: 1307.95) ----------------&gt; Client           |
-|                                                                                |
-+--------------------------------------------------------------------------------+
-</code></pre></div></div>
-
-<p>With HTTP polling:</p>
-<ul>
-  <li>Each request incurs the latency of a brand-new HTTP transaction and TLS handshake.</li>
-  <li>You constantly hit broker rate limits (e.g., 10 requests per second), leading to HTTP <code class="language-plaintext highlighter-rouge">429 Too Many Requests</code>.</li>
-  <li>You waste CPU cycles and network bandwidth asking for updates even when the price has not moved.</li>
-  <li>You miss transient price spikes and liquidity shifts that happen between polling intervals.</li>
-</ul>
-
-<p><strong>WebSockets solve this completely.</strong> With WebSockets, your Java application establishes a single, persistent TCP connection to the broker’s streaming server. Once connected and authenticated, the broker’s Order Management System (OMS) <strong>pushes</strong> price ticks to your application the very instant a trade occurs at the exchange.</p>
-
-<p>Among Indian stockbrokers offering zero brokerage and free API access, <a href="https://shoonya.com/" target="_blank" rel="noopener noreferrer">Shoonya by Finvasia</a> is a premier choice. However, connecting to Shoonya’s WebSocket feed in Java is notorious for causing head-scratching issues. Developers frequently report that their REST login succeeds, tokens are generated, the TCP connection opens, but <strong>zero ticks arrive</strong>, the socket silently hangs, or the broker backend abruptly drops the connection with errors like:</p>
-
-<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="nl">"t"</span><span class="p">:</span><span class="s2">"ck"</span><span class="p">,</span><span class="nl">"s"</span><span class="p">:</span><span class="s2">"NOT_OK"</span><span class="p">}</span><span class="w">
-</span></code></pre></div></div>
-<p>followed by an immediate socket disconnect:</p>
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>code=1008 (Policy Violation)
-</code></pre></div></div>
-
-<p>In this comprehensive guide, we will break down the inner workings of the Shoonya WebSocket protocol (detailed in the <a href="https://shoonya.com/api" target="_blank" rel="noopener noreferrer">Official Shoonya API Documentation</a> as the <strong>Noren OMS streaming protocol</strong>), analyze the <strong>three silent failure modes</strong> that break client applications, and build a robust, production-grade Java client from scratch.</p>
-
-<hr />
-
-<h2 id="the-3-silent-failure-modes-why-most-implementations-fail">The 3 Silent Failure Modes (Why Most Implementations Fail)</h2>
-
-<p>Through rigorous empirical packet testing on live production market feeds, we uncovered three distinct architectural traps that cause Shoonya WebSocket feeds to fail:</p>
-
-<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>+------------------------------------------------------------------------------------------------------+
-|                                   SHOONYA WEBSOCKET FAILURE MODES                                    |
-+--------------------+------------------------------------------+--------------------------------------+
-| Failure Mode       | Root Cause                               | Resulting Symptom                    |
-+--------------------+------------------------------------------+--------------------------------------+
-| 1. Gateway Trap    | Connecting to legacy NorenWSTP endpoint  | TCP connects, but server sends 0 B.  |
-| 2. Payload Trap    | Sending "t":"c" or "susertoken"          | Server returns {"t":"ck","s":"NOT_OK"}|
-| 3. Protocol Race   | Subscribing before handshake confirmed   | Server terminates with code 1008.    |
-+--------------------+------------------------------------------+--------------------------------------+
-</code></pre></div></div>
-
-<p>Let’s examine each failure mode in detail so you can understand what happens under the hood.</p>
-
-<h3 id="failure-mode-1-the-black-hole-gateway-norenwstp-vs-norenwsapi">Failure Mode 1: The “Black Hole” Gateway (<code class="language-plaintext highlighter-rouge">NorenWSTP</code> vs. <code class="language-plaintext highlighter-rouge">NorenWSAPI</code>)</h3>
-
-<p>When searching online forums or historical open-source repositories, you will encounter two different WebSocket URLs for Shoonya:</p>
-
-<ol>
-  <li><code class="language-plaintext highlighter-rouge">wss://api.shoonya.com/NorenWSTP/</code> (Legacy Touchline Gateway)</li>
-  <li><code class="language-plaintext highlighter-rouge">wss://api.shoonya.com/NorenWSAPI/</code> (Modern OMS Streaming Gateway)</li>
-</ol>
-
-<p><strong>The Trap:</strong> If you connect to <code class="language-plaintext highlighter-rouge">NorenWSTP</code>, the TCP connection and HTTP <code class="language-plaintext highlighter-rouge">101 Switching Protocols</code> handshake succeed without any error. Your Java client’s <code class="language-plaintext highlighter-rouge">socket.isOpen()</code> method will return <code class="language-plaintext highlighter-rouge">true</code>.</p>
-
-<p>However, <code class="language-plaintext highlighter-rouge">NorenWSTP</code> is an older gateway that <strong>does not recognize modern OAuth access tokens</strong>. It will accept your incoming bytes, but it will never respond. No acknowledgment packet arrives, no error message is returned, and no market data is streamed. It behaves like a network black hole.</p>
-
-<blockquote>
-  <p><strong>The Golden Rule:</strong> Always connect to the modern, verified streaming gateway:<br />
-<strong><code class="language-plaintext highlighter-rouge">wss://api.shoonya.com/NorenWSAPI/</code></strong></p>
-</blockquote>
-
-<hr />
-
-<h3 id="failure-mode-2-the-deprecated-authentication-payload-tc-vs-ta">Failure Mode 2: The Deprecated Authentication Payload (<code class="language-plaintext highlighter-rouge">"t":"c"</code> vs. <code class="language-plaintext highlighter-rouge">"t":"a"</code>)</h3>
-
-<p>Once your WebSocket connection opens, you must send an authentication packet. In legacy documentation, the recommended payload was:</p>
-
-<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
-  </span><span class="nl">"t"</span><span class="p">:</span><span class="w"> </span><span class="s2">"c"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"uid"</span><span class="p">:</span><span class="w"> </span><span class="s2">"YOUR_USER_ID"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"actid"</span><span class="p">:</span><span class="w"> </span><span class="s2">"YOUR_USER_ID"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"susertoken"</span><span class="p">:</span><span class="w"> </span><span class="s2">"YOUR_SESSION_TOKEN"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"source"</span><span class="p">:</span><span class="w"> </span><span class="s2">"API"</span><span class="w">
-</span><span class="p">}</span><span class="w">
-</span></code></pre></div></div>
-
-<p>If you send this payload today, the broker’s gateway will immediately reject your session:</p>
-
-<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="nl">"t"</span><span class="p">:</span><span class="s2">"ck"</span><span class="p">,</span><span class="nl">"s"</span><span class="p">:</span><span class="s2">"NOT_OK"</span><span class="p">}</span><span class="w">
-</span></code></pre></div></div>
-
-<p>Why does this happen? The field <code class="language-plaintext highlighter-rouge">"t"</code> represents the <strong>task code</strong>. Historically, <code class="language-plaintext highlighter-rouge">"c"</code> stood for “Connect”. On the updated Noren OMS gateway, the task code for authenticating an API session has been transitioned to <code class="language-plaintext highlighter-rouge">"a"</code> (Authorize), and the field name for the token has been standardized from <code class="language-plaintext highlighter-rouge">"susertoken"</code> to <code class="language-plaintext highlighter-rouge">"accesstoken"</code>.</p>
-
-<h4 id="live-production-empirical-diagnostic-matrix">Live Production Empirical Diagnostic Matrix</h4>
-
-<p>To verify the exact payload requirements, we tested all parameter permutations against the live Shoonya production environment:</p>
-
-<table>
-  <thead>
-    <tr>
-      <th style="text-align: left">Endpoint</th>
-      <th style="text-align: center">Task (<code class="language-plaintext highlighter-rouge">t</code>)</th>
-      <th style="text-align: left">Token Key Field</th>
-      <th style="text-align: left">Token Value Format</th>
-      <th style="text-align: left">Resulting Broker Response</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">NorenWSAPI</code></td>
-      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">"c"</code></td>
-      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">susertoken</code></td>
-      <td style="text-align: left">Raw Session Token</td>
-      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">{"t":"ck","s":"NOT_OK"}</code> ❌</td>
-    </tr>
-    <tr>
-      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">NorenWSAPI</code></td>
-      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">"c"</code></td>
-      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">susertoken</code></td>
-      <td style="text-align: left">SHA-256 Hashed Token</td>
-      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">{"t":"ck","s":"NOT_OK"}</code> ❌</td>
-    </tr>
-    <tr>
-      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">NorenWSAPI</code></td>
-      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">"c"</code></td>
-      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">accesstoken</code></td>
-      <td style="text-align: left">Raw Session Token</td>
-      <td style="text-align: left">Connection Dropped (Null) ❌</td>
-    </tr>
-    <tr>
-      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">NorenWSAPI</code></td>
-      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">"a"</code></td>
-      <td style="text-align: left"><code class="language-plaintext highlighter-rouge">susertoken</code></td>
-      <td style="text-align: left">Raw Session Token</td>
-      <td style="text-align: left">Connection Dropped (Null) ❌</td>
-    </tr>
-    <tr>
-      <td style="text-align: left">**<code class="language-plaintext highlighter-rouge">NorenWSAPI</code>**</td>
-      <td style="text-align: center">**<code class="language-plaintext highlighter-rouge">"a"</code>**</td>
-      <td style="text-align: left">**<code class="language-plaintext highlighter-rouge">accesstoken</code>**</td>
-      <td style="text-align: left">**Raw Session Token**</td>
-      <td style="text-align: left">**<code class="language-plaintext highlighter-rouge">{"t":"ak","s":"OK"}</code> ✅**</td>
-    </tr>
-  </tbody>
-</table>
-
-<blockquote>
-  <p><strong>The Working Authentication Payload:</strong></p>
-  <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
-  </span><span class="nl">"t"</span><span class="p">:</span><span class="w"> </span><span class="s2">"a"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"uid"</span><span class="p">:</span><span class="w"> </span><span class="s2">"YOUR_USER_ID"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"actid"</span><span class="p">:</span><span class="w"> </span><span class="s2">"YOUR_USER_ID"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"accesstoken"</span><span class="p">:</span><span class="w"> </span><span class="s2">"YOUR_SESSION_TOKEN"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"source"</span><span class="p">:</span><span class="w"> </span><span class="s2">"API"</span><span class="w">
-</span><span class="p">}</span><span class="w">
-</span></code></pre></div>  </div>
-  <p>When properly formatted, the broker validates your token and responds with an authorization acknowledgment:</p>
-  <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="nl">"t"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ak"</span><span class="p">,</span><span class="w"> </span><span class="nl">"s"</span><span class="p">:</span><span class="w"> </span><span class="s2">"OK"</span><span class="p">,</span><span class="w"> </span><span class="nl">"uid"</span><span class="p">:</span><span class="w"> </span><span class="s2">"YOUR_USER_ID"</span><span class="p">}</span><span class="w">
-</span></code></pre></div>  </div>
-</blockquote>
-
-<hr />
-
-<h3 id="failure-mode-3-asynchronous-protocol-race-condition-premature-subscriptions">Failure Mode 3: Asynchronous Protocol Race Condition (Premature Subscriptions)</h3>
-
-<p>This is the most common bug written by Java developers who are new to event-driven network programming.</p>
-
-<p>Consider this common code snippet:</p>
-
-<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// ❌ ANTI-PATTERN: Sending subscription requests inside onOpen()</span>
-<span class="nd">@Override</span>
-<span class="kd">public</span> <span class="kt">void</span> <span class="nf">onOpen</span><span class="o">(</span><span class="nc">ServerHandshake</span> <span class="n">handshake</span><span class="o">)</span> <span class="o">{</span>
-    <span class="c1">// Step 1: Send Auth</span>
-    <span class="n">send</span><span class="o">(</span><span class="n">authJsonPayload</span><span class="o">);</span> 
-    
-    <span class="c1">// Step 2: Immediately request symbol subscriptions</span>
-    <span class="n">send</span><span class="o">(</span><span class="s">"{\"t\":\"t\",\"k\":\"NSE|2885\"}"</span><span class="o">);</span> <span class="c1">// Reliance Industries</span>
-    <span class="n">send</span><span class="o">(</span><span class="s">"{\"t\":\"t\",\"k\":\"NSE|1333\"}"</span><span class="o">);</span> <span class="c1">// HDFC Bank</span>
-<span class="o">}</span>
-</code></pre></div></div>
-
-<h4 id="why-this-breaks">Why This Breaks</h4>
-<p>WebSocket communication is asynchronous. When your client triggers <code class="language-plaintext highlighter-rouge">onOpen()</code>, the TCP transport layer is ready, but <strong>your session is still unauthenticated on the broker’s OMS backend</strong>.</p>
-
-<p>When you dispatch subscription packets (<code class="language-plaintext highlighter-rouge">"t":"t"</code>) immediately after sending the auth JSON, those packets reach the broker while the gateway is still processing your credentials.</p>
-
-<p>Because the session is not yet authenticated, the broker’s security gateway treats the incoming subscription as unauthorized traffic. It raises a <strong>SEBI/Broker Security Policy Violation</strong> and immediately terminates the socket:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>WebSocket Connection Closed: code=1008 (Policy Violation), reason=Unauthorized
-</code></pre></div></div>
-
-<h4 id="the-solution-a-strict-state-machine">The Solution: A Strict State Machine</h4>
-<p>To guarantee reliable streaming, your client must follow a strict, event-driven state sequence:</p>
-
-<p><img class="mermaid" src="https://mermaid.ink/svg/eyJjb2RlIjoiZ3JhcGggVERcbkFbU3RhcnQ6IERpc2Nvbm5lY3RlZF0gLS0-fGNvbm5lY3RCbG9ja2luZ3wgQlsxLiBDb25uZWN0ZWQ6IFVuYXV0aGVudGljYXRlZF1cbkIgLS0-fG9uT3BlbjogU2VuZCBBdXRofCBDezIuIEF3YWl0aW5nIEJyb2tlciBBY2t9XG5DIC0tPnxBdXRoIEZhaWxlZDogTk9UX09LfCBEW1Nlc3Npb24gUmVqZWN0ZWQgLyBEaXNjb25uZWN0XVxuQyAtLT58QXV0aCBDb25maXJtZWQ6IE9LfCBFWzMuIEF1dGhlbnRpY2F0ZWQgU2Vzc2lvbl1cbkUgLS0-fEZsdXNoIFF1ZXVlZCBXYXRjaGxpc3R8IEZbU3Vic2NyaWJlOiBFeGNoYW5nZSBhbmQgVG9rZW5dXG5GIC0tPiBHWzQuIExpdmUgU3RyZWFtaW5nIE1vZGVdXG5HIC0tPnxDb250aW51b3VzIFRpY2tzfCBIW1Byb2Nlc3MgTWFya2V0IFRpY2tzOiB0ayBhbmQgdGZdXG5HIC0tPnxFdmVyeSAxMCBTZWNvbmRzfCBJW0Rpc3BhdGNoIEhlYXJ0YmVhdDogaF1cbkcgLS4tPnxDb25uZWN0aW9uIERyb3BwZWR8IEpbNS4gQXV0by1SZWNvbm5lY3Q6IDVzIERlbGF5XVxuSiAtLT58UmV0cnkgQ29ubmVjdGlvbnwgQiIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0In19" /></p>
-
-<ol>
-  <li><strong>Inside <code class="language-plaintext highlighter-rouge">onOpen()</code></strong>: Transmit <strong>only</strong> the authentication packet. Do not send any subscription requests.</li>
-  <li><strong>Buffer Watchlist Keys</strong>: Store your desired instruments in a thread-safe set in memory.</li>
-  <li><strong>Inside <code class="language-plaintext highlighter-rouge">onMessage()</code></strong>: Inspect incoming JSON. Wait until you receive <code class="language-plaintext highlighter-rouge">{"t":"ak","s":"OK"}</code>.</li>
-  <li><strong>Dispatch Subscriptions</strong>: Only after the broker confirms authentication do you flush your queued subscription packets to the wire.</li>
-</ol>
-
-<hr />
-
-<h2 id="the-single-socket-concurrency-constraint">The Single-Socket Concurrency Constraint</h2>
-
-<p>Before diving into code, there is an administrative constraint you must know:</p>
-
-<blockquote>
-  <p><strong>Shoonya enforces a strict limit of ONE active WebSocket connection per User ID.</strong></p>
-</blockquote>
-
-<p>If your User ID already has an open WebSocket session, any new connection will either be refused or will cause the broker to silently discard streaming ticks.</p>
-
-<p>Common scenarios where developers accidentally violate this rule:</p>
-<ol>
-  <li><strong>The Official Web Trading Portal is open:</strong> Having <a href="https://trade.shoonya.com/" target="_blank" rel="noopener noreferrer">trade.shoonya.com</a> open in a browser tab maintains an active market data socket.</li>
-  <li><strong>The Mobile App is running in the background:</strong> The Shoonya Android or iOS app frequently maintains an active socket session.</li>
-  <li><strong>An orphaned Java or Python process is still running:</strong> If you ran an earlier test script and stopped it abruptly inside your IDE without closing the socket, the JVM process might still be running in the background.</li>
-</ol>
-
-<h3 id="how-to-clean-up-orphaned-sessions">How to Clean Up Orphaned Sessions</h3>
-<p>Before launching your Java market data engine, ensure no stale Java processes are holding onto the connection.</p>
-
-<p>On Windows (PowerShell):</p>
-<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c"># Check for existing Java processes</span><span class="w">
-</span><span class="n">Get-Process</span><span class="w"> </span><span class="nt">-Name</span><span class="w"> </span><span class="nx">java</span><span class="w"> </span><span class="nt">-ErrorAction</span><span class="w"> </span><span class="nx">SilentlyContinue</span><span class="w">
-
-</span><span class="c"># Terminate orphaned instances if necessary</span><span class="w">
-</span><span class="n">Stop-Process</span><span class="w"> </span><span class="nt">-Name</span><span class="w"> </span><span class="nx">java</span><span class="w"> </span><span class="nt">-Force</span><span class="w"> </span><span class="nt">-ErrorAction</span><span class="w"> </span><span class="nx">SilentlyContinue</span><span class="w">
-</span></code></pre></div></div>
-
-<p>On macOS / Linux:</p>
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>killall <span class="nt">-9</span> java
-</code></pre></div></div>
-
-<hr />
-
-<h2 id="understanding-shoonya-market-packets">Understanding Shoonya Market Packets</h2>
-
-<p>Shoonya’s WebSocket protocol uses compact JSON packets designed for high throughput and low bandwidth. Here are the primary message types your client will handle:</p>
-
-<h3 id="1-the-touchline-subscription-request-tt">1. The Touchline Subscription Request (<code class="language-plaintext highlighter-rouge">"t":"t"</code>)</h3>
-<p>To subscribe to real-time price updates for a stock or index, send a packet with task <code class="language-plaintext highlighter-rouge">"t"</code> set to <code class="language-plaintext highlighter-rouge">"t"</code> (Touchline) and key <code class="language-plaintext highlighter-rouge">"k"</code> formatted as <code class="language-plaintext highlighter-rouge">EXCHANGE|TOKEN</code>:</p>
-
-<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
-  </span><span class="nl">"t"</span><span class="p">:</span><span class="w"> </span><span class="s2">"t"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"k"</span><span class="p">:</span><span class="w"> </span><span class="s2">"NSE|2885"</span><span class="w">
-</span><span class="p">}</span><span class="w">
-</span></code></pre></div></div>
-
-<p><em>Note: In the Indian market, <code class="language-plaintext highlighter-rouge">2885</code> is the official exchange token for Reliance Industries (<code class="language-plaintext highlighter-rouge">RELIANCE</code>) on the National Stock Exchange (<code class="language-plaintext highlighter-rouge">NSE</code>).</em></p>
-
-<h3 id="2-the-initial-touchline-snapshot-ttk">2. The Initial Touchline Snapshot (<code class="language-plaintext highlighter-rouge">"t":"tk"</code>)</h3>
-<p>Immediately after subscribing to a valid instrument, the broker responds with a full touchline snapshot packet (<code class="language-plaintext highlighter-rouge">"tk"</code>):</p>
-
-<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
-  </span><span class="nl">"t"</span><span class="p">:</span><span class="w"> </span><span class="s2">"tk"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"e"</span><span class="p">:</span><span class="w"> </span><span class="s2">"NSE"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"tk"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2885"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"ts"</span><span class="p">:</span><span class="w"> </span><span class="s2">"RELIANCE-EQ"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"pp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"ls"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"ti"</span><span class="p">:</span><span class="w"> </span><span class="s2">"0.05"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"lp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1308.00"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"pc"</span><span class="p">:</span><span class="w"> </span><span class="s2">"0.45"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"v"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2493611"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"o"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1300.00"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"h"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1314.50"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"l"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1298.10"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"c"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1302.10"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"ap"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1307.25"</span><span class="w">
-</span><span class="p">}</span><span class="w">
-</span></code></pre></div></div>
-
-<p>Key fields in the snapshot packet:</p>
-<ul>
-  <li><code class="language-plaintext highlighter-rouge">tk</code>: Exchange Token ID.</li>
-  <li><code class="language-plaintext highlighter-rouge">ts</code>: Trading Symbol (e.g., <code class="language-plaintext highlighter-rouge">RELIANCE-EQ</code>).</li>
-  <li><code class="language-plaintext highlighter-rouge">lp</code>: <strong>Last Traded Price (LTP)</strong>.</li>
-  <li><code class="language-plaintext highlighter-rouge">pc</code>: Percentage Change since yesterday’s close.</li>
-  <li><code class="language-plaintext highlighter-rouge">v</code>: Total Cumulative Traded Volume for the day.</li>
-  <li><code class="language-plaintext highlighter-rouge">o</code>, <code class="language-plaintext highlighter-rouge">h</code>, <code class="language-plaintext highlighter-rouge">l</code>, <code class="language-plaintext highlighter-rouge">c</code>: Open, High, Low, and Previous Day Close prices.</li>
-  <li><code class="language-plaintext highlighter-rouge">ap</code>: Average Traded Price (VWAP).</li>
-</ul>
-
-<h3 id="3-real-time-tick-feeds-ttf">3. Real-Time Tick Feeds (<code class="language-plaintext highlighter-rouge">"t":"tf"</code>)</h3>
-<p>As subsequent trades occur at the exchange, the broker does not re-send the full snapshot. Instead, it streams lightweight delta packets (<code class="language-plaintext highlighter-rouge">"tf"</code> for Touchline Feed) containing only the fields that changed:</p>
-
-<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
-  </span><span class="nl">"t"</span><span class="p">:</span><span class="w"> </span><span class="s2">"tf"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"e"</span><span class="p">:</span><span class="w"> </span><span class="s2">"NSE"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"tk"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2885"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"lp"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1308.25"</span><span class="p">,</span><span class="w">
-  </span><span class="nl">"v"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2493850"</span><span class="w">
-</span><span class="p">}</span><span class="w">
-</span></code></pre></div></div>
-
-<h3 id="4-heartbeat-keep-alive-th">4. Heartbeat Keep-Alive (<code class="language-plaintext highlighter-rouge">"t":"h"</code>)</h3>
-<p>To prevent stateful network routers, NAT firewalls, and broker load balancers from terminating idle connections, you must send a lightweight heartbeat ping every 10 to 15 seconds:</p>
-
-<div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
-  </span><span class="nl">"t"</span><span class="p">:</span><span class="w"> </span><span class="s2">"h"</span><span class="w">
-</span><span class="p">}</span><span class="w">
-</span></code></pre></div></div>
-
-<hr />
-
-<h2 id="end-to-end-websocket-lifecycle-sequence">End-to-End WebSocket Lifecycle Sequence</h2>
-
-<p>Here is how the complete communication flow unfolds between your Java trading application and Shoonya’s OMS backend:</p>
-
-<p><img class="mermaid" src="https://mermaid.ink/svg/eyJjb2RlIjoic2VxdWVuY2VEaWFncmFtXG5hdXRvbnVtYmVyXG5hY3RvciBEZXYgYXMgQWxnb3JpdGhtaWMgRW5naW5lXG5wYXJ0aWNpcGFudCBDbGllbnQgYXMgSmF2YSBXZWJTb2NrZXQgQ2xpZW50XG5wYXJ0aWNpcGFudCBHYXRld2F5IGFzIFNob29ueWEgTm9yZW5XU0FQSVxucGFydGljaXBhbnQgT01TIGFzIFNob29ueWEgT01TIEJhY2tlbmRcbiUlLVxuRGV2LT4-Q2xpZW50OiAxLiBJbml0aWFsaXplKHVzZXJJZCwgYWNjZXNzVG9rZW4pXG5EZXYtPj5DbGllbnQ6IDIuIHN1YnNjcmliZSgnTlNFJywgJzI4ODUnKSBbQnVmZmVyZWQgaW4gTWVtb3J5XVxuRGV2LT4-Q2xpZW50OiAzLiBjb25uZWN0KClcbiUlLVxuQ2xpZW50LT4-R2F0ZXdheTogVENQIC8gVExTIEhhbmRzaGFrZSAod3NzOi8vYXBpLnNob29ueWEuY29tL05vcmVuV1NBUEkvKVxuR2F0ZXdheS0tPj5DbGllbnQ6IEhUVFAgMTAxIFN3aXRjaGluZyBQcm90b2NvbHMgKG9uT3BlbilcbiUlLVxuTm90ZSBvdmVyIENsaWVudCxHYXRld2F5OiBTdGVwIDE6IEF1dGhlbnRpY2F0aW9uIEhhbmRzaGFrZVxuQ2xpZW50LT4-R2F0ZXdheTogU2VuZCBBdXRoOiB7dDogJ2EnLCB1aWQsIGFjdGlkLCBhY2Nlc3N0b2tlbiwgc291cmNlOiAnQVBJJ31cbkdhdGV3YXktPj5PTVM6IFZhbGlkYXRlIFNlc3Npb24gVG9rZW5cbk9NUy0tPj5HYXRld2F5OiBTZXNzaW9uIFZlcmlmaWVkXG5HYXRld2F5LS0-PkNsaWVudDogQXV0aCBBY2s6IHt0OiAnYWsnLCBzOiAnT0snLCB1aWR9XG4lJS1cbk5vdGUgb3ZlciBDbGllbnQsR2F0ZXdheTogU3RlcCAyOiBQb3N0LUhhbmRzaGFrZSBTdWJzY3JpcHRpb24gRGlzcGF0Y2hcbkNsaWVudC0-PkdhdGV3YXk6IFN1YnNjcmliZToge3Q6ICd0JywgazogJ05TRXwyODg1J31cbkdhdGV3YXktPj5PTVM6IFJlZ2lzdGVyIE5TRSBUb2tlbiAyODg1IGZvciBUb3VjaGxpbmUgU3RyZWFtXG4lJS1cbk5vdGUgb3ZlciBDbGllbnQsT01TOiBTdGVwIDM6IFJlYWwtVGltZSBNYXJrZXQgRmVlZCAmIEtlZXAtQWxpdmVcbk9NUy0tPj5DbGllbnQ6IEluaXRpYWwgU25hcHNob3Q6IHt0OiAndGsnLCB0azogJzI4ODUnLCBscDogMTMwOC4wMCwgdjogMjQ5MzYxMX1cbk9NUy0tPj5DbGllbnQ6IExpdmUgRGVsdGEgVGljazoge3Q6ICd0ZicsIHRrOiAnMjg4NScsIGxwOiAxMzA4LjEwLCB2OiAyNDkzOTIwfVxubG9vcCBFdmVyeSAxMCBTZWNvbmRzXG5DbGllbnQtPj5HYXRld2F5OiBIZWFydGJlYXQgUGluZzoge3Q6ICdoJ31cbmVuZCIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0In19" /></p>
-
-<hr />
-
-<h2 id="building-the-production-java-client">Building the Production Java Client</h2>
-
-<p>Now let’s build a complete, resilient market data streaming client in pure Java 17+ (compatible with Java 21+).</p>
-
-<h3 id="project-dependencies">Project Dependencies</h3>
-
-<p>We will use two standard, lightweight libraries:</p>
-<ol>
-  <li><strong><code class="language-plaintext highlighter-rouge">Java-WebSocket</code></strong>: A fast, pure-Java WebSocket implementation with zero external transport dependencies (see the <a href="https://github.com/TooTallNate/Java-WebSocket" target="_blank" rel="noopener noreferrer">Java-WebSocket GitHub Repository</a>).</li>
-  <li><strong><code class="language-plaintext highlighter-rouge">Jackson Databind</code></strong>: High-performance JSON parser for reading and writing protocol packets.</li>
-</ol>
-
-<p><em>(Note: If you are cross-referencing Finvasia’s official Java repository, you can also inspect the <a href="https://github.com/Shoonya-Dev/ShoonyaApi-java" target="_blank" rel="noopener noreferrer">ShoonyaApi-java GitHub repository</a>).</em></p>
-
-<h4 id="maven-configuration-pomxml">Maven Configuration (<code class="language-plaintext highlighter-rouge">pom.xml</code>)</h4>
-<div class="language-xml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;dependencies&gt;</span>
-    <span class="c">&lt;!-- Java WebSocket Client Library --&gt;</span>
-    <span class="nt">&lt;dependency&gt;</span>
-        <span class="nt">&lt;groupId&gt;</span>org.java-websocket<span class="nt">&lt;/groupId&gt;</span>
-        <span class="nt">&lt;artifactId&gt;</span>Java-WebSocket<span class="nt">&lt;/artifactId&gt;</span>
-        <span class="nt">&lt;version&gt;</span>1.5.7<span class="nt">&lt;/version&gt;</span>
-    <span class="nt">&lt;/dependency&gt;</span>
-
-    <span class="c">&lt;!-- Jackson JSON Processing --&gt;</span>
-    <span class="nt">&lt;dependency&gt;</span>
-        <span class="nt">&lt;groupId&gt;</span>com.fasterxml.jackson.core<span class="nt">&lt;/groupId&gt;</span>
-        <span class="nt">&lt;artifactId&gt;</span>jackson-databind<span class="nt">&lt;/artifactId&gt;</span>
-        <span class="nt">&lt;version&gt;</span>2.17.2<span class="nt">&lt;/version&gt;</span>
-    <span class="nt">&lt;/dependency&gt;</span>
-
-    <span class="c">&lt;!-- SLF4J Logging API --&gt;</span>
-    <span class="nt">&lt;dependency&gt;</span>
-        <span class="nt">&lt;groupId&gt;</span>org.slf4j<span class="nt">&lt;/groupId&gt;</span>
-        <span class="nt">&lt;artifactId&gt;</span>slf4j-api<span class="nt">&lt;/artifactId&gt;</span>
-        <span class="nt">&lt;version&gt;</span>2.0.13<span class="nt">&lt;/version&gt;</span>
-    <span class="nt">&lt;/dependency&gt;</span>
-    <span class="nt">&lt;dependency&gt;</span>
-        <span class="nt">&lt;groupId&gt;</span>ch.qos.logback<span class="nt">&lt;/groupId&gt;</span>
-        <span class="nt">&lt;artifactId&gt;</span>logback-classic<span class="nt">&lt;/artifactId&gt;</span>
-        <span class="nt">&lt;version&gt;</span>1.5.6<span class="nt">&lt;/version&gt;</span>
-    <span class="nt">&lt;/dependency&gt;</span>
-<span class="nt">&lt;/dependencies&gt;</span>
-</code></pre></div></div>
-
-<h4 id="gradle-configuration-buildgradle">Gradle Configuration (<code class="language-plaintext highlighter-rouge">build.gradle</code>)</h4>
-<div class="language-groovy highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">dependencies</span> <span class="o">{</span>
-    <span class="n">implementation</span> <span class="s1">'org.java-websocket:Java-WebSocket:1.5.7'</span>
-    <span class="n">implementation</span> <span class="s1">'com.fasterxml.jackson.core:jackson-databind:2.17.2'</span>
-    <span class="n">implementation</span> <span class="s1">'org.slf4j:slf4j-api:2.0.13'</span>
-    <span class="n">implementation</span> <span class="s1">'ch.qos.logback:logback-classic:1.5.6'</span>
-<span class="o">}</span>
-</code></pre></div></div>
-
-<hr />
-
-<h3 id="the-complete-java-implementation">The Complete Java Implementation</h3>
-
-<p>Here is the full implementation of <code class="language-plaintext highlighter-rouge">ShoonyaMarketDataClient.java</code>:</p>
-
-<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kn">package</span> <span class="nn">com.thoughtstopen.trading.marketdata</span><span class="o">;</span>
-
-<span class="kn">import</span> <span class="nn">com.fasterxml.jackson.databind.JsonNode</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">com.fasterxml.jackson.databind.ObjectMapper</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">org.java_websocket.client.WebSocketClient</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">org.java_websocket.handshake.ServerHandshake</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">org.slf4j.Logger</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">org.slf4j.LoggerFactory</span><span class="o">;</span>
-
-<span class="kn">import</span> <span class="nn">java.net.URI</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">java.util.HashMap</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">java.util.Map</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">java.util.Set</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">java.util.concurrent.ConcurrentHashMap</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">java.util.concurrent.Executors</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">java.util.concurrent.ScheduledExecutorService</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">java.util.concurrent.TimeUnit</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">java.util.concurrent.atomic.AtomicBoolean</span><span class="o">;</span>
-
-<span class="cm">/**
- * Production-ready Shoonya (Finvasia) WebSocket client adhering to the
- * verified NorenWSAPI protocol, sequenced state validation, and resilient
- * auto-reconnection mechanics.
- */</span>
-<span class="kd">public</span> <span class="kd">class</span> <span class="nc">ShoonyaMarketDataClient</span> <span class="o">{</span>
-
-    <span class="kd">private</span> <span class="kd">static</span> <span class="kd">final</span> <span class="nc">Logger</span> <span class="n">log</span> <span class="o">=</span> <span class="nc">LoggerFactory</span><span class="o">.</span><span class="na">getLogger</span><span class="o">(</span><span class="nc">ShoonyaMarketDataClient</span><span class="o">.</span><span class="na">class</span><span class="o">);</span>
-
-    <span class="c1">// Official production WebSocket streaming endpoint</span>
-    <span class="kd">public</span> <span class="kd">static</span> <span class="kd">final</span> <span class="nc">String</span> <span class="no">OFFICIAL_WS_URL</span> <span class="o">=</span> <span class="s">"wss://api.shoonya.com/NorenWSAPI/"</span><span class="o">;</span>
-
-    <span class="kd">private</span> <span class="kd">final</span> <span class="nc">String</span> <span class="n">userId</span><span class="o">;</span>
-    <span class="kd">private</span> <span class="kd">final</span> <span class="nc">String</span> <span class="n">accessToken</span><span class="o">;</span>
-    <span class="kd">private</span> <span class="kd">final</span> <span class="nc">ObjectMapper</span> <span class="n">objectMapper</span> <span class="o">=</span> <span class="k">new</span> <span class="nc">ObjectMapper</span><span class="o">();</span>
-
-    <span class="c1">// Thread-safe set of instruments to track across reconnects (Format: EXCHANGE|TOKEN)</span>
-    <span class="kd">private</span> <span class="kd">final</span> <span class="nc">Set</span><span class="o">&lt;</span><span class="nc">String</span><span class="o">&gt;</span> <span class="n">subscribedSymbols</span> <span class="o">=</span> <span class="nc">ConcurrentHashMap</span><span class="o">.</span><span class="na">newKeySet</span><span class="o">();</span>
-
-    <span class="c1">// State flags</span>
-    <span class="kd">private</span> <span class="kd">final</span> <span class="nc">AtomicBoolean</span> <span class="n">sessionAuthenticated</span> <span class="o">=</span> <span class="k">new</span> <span class="nc">AtomicBoolean</span><span class="o">(</span><span class="kc">false</span><span class="o">);</span>
-    <span class="kd">private</span> <span class="kd">final</span> <span class="nc">AtomicBoolean</span> <span class="n">isClosedExplicitly</span> <span class="o">=</span> <span class="k">new</span> <span class="nc">AtomicBoolean</span><span class="o">(</span><span class="kc">false</span><span class="o">);</span>
-
-    <span class="c1">// Background executor for heartbeats and reconnection scheduling</span>
-    <span class="kd">private</span> <span class="kd">final</span> <span class="nc">ScheduledExecutorService</span> <span class="n">scheduler</span> <span class="o">=</span> <span class="nc">Executors</span><span class="o">.</span><span class="na">newScheduledThreadPool</span><span class="o">(</span><span class="mi">2</span><span class="o">);</span>
-
-    <span class="kd">private</span> <span class="nc">InnerWebSocketClient</span> <span class="n">socketClient</span><span class="o">;</span>
-
-    <span class="kd">public</span> <span class="nf">ShoonyaMarketDataClient</span><span class="o">(</span><span class="nc">String</span> <span class="n">userId</span><span class="o">,</span> <span class="nc">String</span> <span class="n">accessToken</span><span class="o">)</span> <span class="o">{</span>
-        <span class="k">if</span> <span class="o">(</span><span class="n">userId</span> <span class="o">==</span> <span class="kc">null</span> <span class="o">||</span> <span class="n">userId</span><span class="o">.</span><span class="na">isBlank</span><span class="o">())</span> <span class="o">{</span>
-            <span class="k">throw</span> <span class="k">new</span> <span class="nf">IllegalArgumentException</span><span class="o">(</span><span class="s">"User ID cannot be null or blank"</span><span class="o">);</span>
-        <span class="o">}</span>
-        <span class="k">if</span> <span class="o">(</span><span class="n">accessToken</span> <span class="o">==</span> <span class="kc">null</span> <span class="o">||</span> <span class="n">accessToken</span><span class="o">.</span><span class="na">isBlank</span><span class="o">())</span> <span class="o">{</span>
-            <span class="k">throw</span> <span class="k">new</span> <span class="nf">IllegalArgumentException</span><span class="o">(</span><span class="s">"Access token cannot be null or blank"</span><span class="o">);</span>
-        <span class="o">}</span>
-        <span class="k">this</span><span class="o">.</span><span class="na">userId</span> <span class="o">=</span> <span class="n">userId</span><span class="o">;</span>
-        <span class="k">this</span><span class="o">.</span><span class="na">accessToken</span> <span class="o">=</span> <span class="n">accessToken</span><span class="o">;</span>
-    <span class="o">}</span>
-
-    <span class="cm">/**
-     * Establishes connection to the Shoonya streaming gateway.
-     */</span>
-    <span class="kd">public</span> <span class="kd">synchronized</span> <span class="kt">void</span> <span class="nf">connect</span><span class="o">()</span> <span class="kd">throws</span> <span class="nc">Exception</span> <span class="o">{</span>
-        <span class="k">if</span> <span class="o">(</span><span class="n">socketClient</span> <span class="o">!=</span> <span class="kc">null</span> <span class="o">&amp;&amp;</span> <span class="n">socketClient</span><span class="o">.</span><span class="na">isOpen</span><span class="o">())</span> <span class="o">{</span>
-            <span class="n">log</span><span class="o">.</span><span class="na">warn</span><span class="o">(</span><span class="s">"WebSocket is already connected."</span><span class="o">);</span>
-            <span class="k">return</span><span class="o">;</span>
-        <span class="o">}</span>
-
-        <span class="n">isClosedExplicitly</span><span class="o">.</span><span class="na">set</span><span class="o">(</span><span class="kc">false</span><span class="o">);</span>
-        <span class="n">sessionAuthenticated</span><span class="o">.</span><span class="na">set</span><span class="o">(</span><span class="kc">false</span><span class="o">);</span>
-
-        <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"Opening WebSocket connection to {}"</span><span class="o">,</span> <span class="no">OFFICIAL_WS_URL</span><span class="o">);</span>
-        <span class="n">socketClient</span> <span class="o">=</span> <span class="k">new</span> <span class="nc">InnerWebSocketClient</span><span class="o">(</span><span class="no">URI</span><span class="o">.</span><span class="na">create</span><span class="o">(</span><span class="no">OFFICIAL_WS_URL</span><span class="o">));</span>
-
-        <span class="c1">// Connect synchronously with a 10-second timeout</span>
-        <span class="kt">boolean</span> <span class="n">connected</span> <span class="o">=</span> <span class="n">socketClient</span><span class="o">.</span><span class="na">connectBlocking</span><span class="o">(</span><span class="mi">10</span><span class="o">,</span> <span class="nc">TimeUnit</span><span class="o">.</span><span class="na">SECONDS</span><span class="o">);</span>
-        <span class="k">if</span> <span class="o">(!</span><span class="n">connected</span><span class="o">)</span> <span class="o">{</span>
-            <span class="k">throw</span> <span class="k">new</span> <span class="nf">IllegalStateException</span><span class="o">(</span><span class="s">"Failed to establish WebSocket TCP connection within timeout."</span><span class="o">);</span>
-        <span class="o">}</span>
-
-        <span class="c1">// Schedule periodic keep-alive heartbeat ping every 10 seconds</span>
-        <span class="n">scheduler</span><span class="o">.</span><span class="na">scheduleAtFixedRate</span><span class="o">(()</span> <span class="o">-&gt;</span> <span class="o">{</span>
-            <span class="k">try</span> <span class="o">{</span>
-                <span class="k">if</span> <span class="o">(</span><span class="n">socketClient</span> <span class="o">!=</span> <span class="kc">null</span> <span class="o">&amp;&amp;</span> <span class="n">socketClient</span><span class="o">.</span><span class="na">isOpen</span><span class="o">()</span> <span class="o">&amp;&amp;</span> <span class="n">sessionAuthenticated</span><span class="o">.</span><span class="na">get</span><span class="o">())</span> <span class="o">{</span>
-                    <span class="n">socketClient</span><span class="o">.</span><span class="na">send</span><span class="o">(</span><span class="s">"{\"t\":\"h\"}"</span><span class="o">);</span>
-                    <span class="n">log</span><span class="o">.</span><span class="na">trace</span><span class="o">(</span><span class="s">"Dispatched heartbeat ping"</span><span class="o">);</span>
-                <span class="o">}</span>
-            <span class="o">}</span> <span class="k">catch</span> <span class="o">(</span><span class="nc">Exception</span> <span class="n">e</span><span class="o">)</span> <span class="o">{</span>
-                <span class="n">log</span><span class="o">.</span><span class="na">error</span><span class="o">(</span><span class="s">"Error sending heartbeat"</span><span class="o">,</span> <span class="n">e</span><span class="o">);</span>
-            <span class="o">}</span>
-        <span class="o">},</span> <span class="mi">10</span><span class="o">,</span> <span class="mi">10</span><span class="o">,</span> <span class="nc">TimeUnit</span><span class="o">.</span><span class="na">SECONDS</span><span class="o">);</span>
-    <span class="o">}</span>
-
-    <span class="cm">/**
-     * Subscribes to touchline updates for an instrument.
-     * If the session is already authenticated, the packet is sent immediately.
-     * Otherwise, the key is saved and dispatched automatically upon handshake confirmation.
-     *
-     * @param exchange The market segment ("NSE", "BSE", "NFO", "MCX")
-     * @param token    The numeric exchange token (e.g. "2885" for Reliance)
-     */</span>
-    <span class="kd">public</span> <span class="kt">void</span> <span class="nf">subscribe</span><span class="o">(</span><span class="nc">String</span> <span class="n">exchange</span><span class="o">,</span> <span class="nc">String</span> <span class="n">token</span><span class="o">)</span> <span class="o">{</span>
-        <span class="nc">String</span> <span class="n">instrumentKey</span> <span class="o">=</span> <span class="n">exchange</span><span class="o">.</span><span class="na">trim</span><span class="o">().</span><span class="na">toUpperCase</span><span class="o">()</span> <span class="o">+</span> <span class="s">"|"</span> <span class="o">+</span> <span class="n">token</span><span class="o">.</span><span class="na">trim</span><span class="o">();</span>
-        <span class="n">subscribedSymbols</span><span class="o">.</span><span class="na">add</span><span class="o">(</span><span class="n">instrumentKey</span><span class="o">);</span>
-
-        <span class="k">if</span> <span class="o">(</span><span class="n">sessionAuthenticated</span><span class="o">.</span><span class="na">get</span><span class="o">()</span> <span class="o">&amp;&amp;</span> <span class="n">socketClient</span> <span class="o">!=</span> <span class="kc">null</span> <span class="o">&amp;&amp;</span> <span class="n">socketClient</span><span class="o">.</span><span class="na">isOpen</span><span class="o">())</span> <span class="o">{</span>
-            <span class="n">sendSubscriptionPacket</span><span class="o">(</span><span class="n">instrumentKey</span><span class="o">);</span>
-        <span class="o">}</span> <span class="k">else</span> <span class="o">{</span>
-            <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"Session not yet authenticated. Queued {} for post-handshake subscription."</span><span class="o">,</span> <span class="n">instrumentKey</span><span class="o">);</span>
-        <span class="o">}</span>
-    <span class="o">}</span>
-
-    <span class="kd">private</span> <span class="kt">void</span> <span class="nf">sendSubscriptionPacket</span><span class="o">(</span><span class="nc">String</span> <span class="n">instrumentKey</span><span class="o">)</span> <span class="o">{</span>
-        <span class="k">try</span> <span class="o">{</span>
-            <span class="nc">Map</span><span class="o">&lt;</span><span class="nc">String</span><span class="o">,</span> <span class="nc">String</span><span class="o">&gt;</span> <span class="n">packet</span> <span class="o">=</span> <span class="nc">Map</span><span class="o">.</span><span class="na">of</span><span class="o">(</span>
-                    <span class="s">"t"</span><span class="o">,</span> <span class="s">"t"</span><span class="o">,</span>
-                    <span class="s">"k"</span><span class="o">,</span> <span class="n">instrumentKey</span>
-            <span class="o">);</span>
-            <span class="nc">String</span> <span class="n">json</span> <span class="o">=</span> <span class="n">objectMapper</span><span class="o">.</span><span class="na">writeValueAsString</span><span class="o">(</span><span class="n">packet</span><span class="o">);</span>
-            <span class="n">socketClient</span><span class="o">.</span><span class="na">send</span><span class="o">(</span><span class="n">json</span><span class="o">);</span>
-            <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"Dispatched touchline subscription for {}"</span><span class="o">,</span> <span class="n">instrumentKey</span><span class="o">);</span>
-        <span class="o">}</span> <span class="k">catch</span> <span class="o">(</span><span class="nc">Exception</span> <span class="n">e</span><span class="o">)</span> <span class="o">{</span>
-            <span class="n">log</span><span class="o">.</span><span class="na">error</span><span class="o">(</span><span class="s">"Failed to send subscription packet for {}"</span><span class="o">,</span> <span class="n">instrumentKey</span><span class="o">,</span> <span class="n">e</span><span class="o">);</span>
-        <span class="o">}</span>
-    <span class="o">}</span>
-
-    <span class="cm">/**
-     * Gracefully terminates the WebSocket session and shuts down background executors.
-     */</span>
-    <span class="kd">public</span> <span class="kd">synchronized</span> <span class="kt">void</span> <span class="nf">disconnect</span><span class="o">()</span> <span class="o">{</span>
-        <span class="n">isClosedExplicitly</span><span class="o">.</span><span class="na">set</span><span class="o">(</span><span class="kc">true</span><span class="o">);</span>
-        <span class="n">sessionAuthenticated</span><span class="o">.</span><span class="na">set</span><span class="o">(</span><span class="kc">false</span><span class="o">);</span>
-
-        <span class="k">if</span> <span class="o">(</span><span class="n">socketClient</span> <span class="o">!=</span> <span class="kc">null</span><span class="o">)</span> <span class="o">{</span>
-            <span class="k">try</span> <span class="o">{</span>
-                <span class="n">socketClient</span><span class="o">.</span><span class="na">close</span><span class="o">();</span>
-            <span class="o">}</span> <span class="k">catch</span> <span class="o">(</span><span class="nc">Exception</span> <span class="n">e</span><span class="o">)</span> <span class="o">{</span>
-                <span class="n">log</span><span class="o">.</span><span class="na">warn</span><span class="o">(</span><span class="s">"Error while closing WebSocket client"</span><span class="o">,</span> <span class="n">e</span><span class="o">);</span>
-            <span class="o">}</span>
-        <span class="o">}</span>
-        <span class="n">scheduler</span><span class="o">.</span><span class="na">shutdownNow</span><span class="o">();</span>
-        <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"Shoonya WebSocket client cleanly disconnected."</span><span class="o">);</span>
-    <span class="o">}</span>
-
-    <span class="cm">/**
-     * Internal WebSocket listener managing network events and protocol transitions.
-     */</span>
-    <span class="kd">private</span> <span class="kd">class</span> <span class="nc">InnerWebSocketClient</span> <span class="kd">extends</span> <span class="nc">WebSocketClient</span> <span class="o">{</span>
-
-        <span class="kd">public</span> <span class="nf">InnerWebSocketClient</span><span class="o">(</span><span class="no">URI</span> <span class="n">serverUri</span><span class="o">)</span> <span class="o">{</span>
-            <span class="kd">super</span><span class="o">(</span><span class="n">serverUri</span><span class="o">);</span>
-        <span class="o">}</span>
-
-        <span class="nd">@Override</span>
-        <span class="kd">public</span> <span class="kt">void</span> <span class="nf">onOpen</span><span class="o">(</span><span class="nc">ServerHandshake</span> <span class="n">handshake</span><span class="o">)</span> <span class="o">{</span>
-            <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"TCP / TLS connection established. HTTP Upgrade Status: {}"</span><span class="o">,</span> <span class="n">handshake</span><span class="o">.</span><span class="na">getHttpStatusMessage</span><span class="o">());</span>
-            <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"Dispatching authorization handshake payload..."</span><span class="o">);</span>
-
-            <span class="k">try</span> <span class="o">{</span>
-                <span class="c1">// VERIFIED NOREN AUTHENTICATION PACKET FORMAT</span>
-                <span class="nc">Map</span><span class="o">&lt;</span><span class="nc">String</span><span class="o">,</span> <span class="nc">Object</span><span class="o">&gt;</span> <span class="n">auth</span> <span class="o">=</span> <span class="k">new</span> <span class="nc">HashMap</span><span class="o">&lt;&gt;();</span>
-                <span class="n">auth</span><span class="o">.</span><span class="na">put</span><span class="o">(</span><span class="s">"t"</span><span class="o">,</span> <span class="s">"a"</span><span class="o">);</span>
-                <span class="n">auth</span><span class="o">.</span><span class="na">put</span><span class="o">(</span><span class="s">"uid"</span><span class="o">,</span> <span class="n">userId</span><span class="o">);</span>
-                <span class="n">auth</span><span class="o">.</span><span class="na">put</span><span class="o">(</span><span class="s">"actid"</span><span class="o">,</span> <span class="n">userId</span><span class="o">);</span>
-                <span class="n">auth</span><span class="o">.</span><span class="na">put</span><span class="o">(</span><span class="s">"accesstoken"</span><span class="o">,</span> <span class="n">accessToken</span><span class="o">);</span> <span class="c1">// Must be "accesstoken", not "susertoken"</span>
-                <span class="n">auth</span><span class="o">.</span><span class="na">put</span><span class="o">(</span><span class="s">"source"</span><span class="o">,</span> <span class="s">"API"</span><span class="o">);</span>
-
-                <span class="nc">String</span> <span class="n">payload</span> <span class="o">=</span> <span class="n">objectMapper</span><span class="o">.</span><span class="na">writeValueAsString</span><span class="o">(</span><span class="n">auth</span><span class="o">);</span>
-                <span class="n">send</span><span class="o">(</span><span class="n">payload</span><span class="o">);</span>
-                <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"Auth packet transmitted. Waiting for acknowledgment from broker..."</span><span class="o">);</span>
-            <span class="o">}</span> <span class="k">catch</span> <span class="o">(</span><span class="nc">Exception</span> <span class="n">e</span><span class="o">)</span> <span class="o">{</span>
-                <span class="n">log</span><span class="o">.</span><span class="na">error</span><span class="o">(</span><span class="s">"Failed to encode or send auth handshake"</span><span class="o">,</span> <span class="n">e</span><span class="o">);</span>
-            <span class="o">}</span>
-        <span class="o">}</span>
-
-        <span class="nd">@Override</span>
-        <span class="kd">public</span> <span class="kt">void</span> <span class="nf">onMessage</span><span class="o">(</span><span class="nc">String</span> <span class="n">message</span><span class="o">)</span> <span class="o">{</span>
-            <span class="k">try</span> <span class="o">{</span>
-                <span class="nc">JsonNode</span> <span class="n">root</span> <span class="o">=</span> <span class="n">objectMapper</span><span class="o">.</span><span class="na">readTree</span><span class="o">(</span><span class="n">message</span><span class="o">);</span>
-                <span class="nc">String</span> <span class="n">type</span> <span class="o">=</span> <span class="n">root</span><span class="o">.</span><span class="na">path</span><span class="o">(</span><span class="s">"t"</span><span class="o">).</span><span class="na">asText</span><span class="o">(</span><span class="s">""</span><span class="o">);</span>
-
-                <span class="c1">// 1. Connection Acknowledgment Handshake</span>
-                <span class="k">if</span> <span class="o">(</span><span class="s">"ak"</span><span class="o">.</span><span class="na">equalsIgnoreCase</span><span class="o">(</span><span class="n">type</span><span class="o">)</span> <span class="o">||</span> <span class="s">"ck"</span><span class="o">.</span><span class="na">equalsIgnoreCase</span><span class="o">(</span><span class="n">type</span><span class="o">))</span> <span class="o">{</span>
-                    <span class="nc">String</span> <span class="n">status</span> <span class="o">=</span> <span class="n">root</span><span class="o">.</span><span class="na">path</span><span class="o">(</span><span class="s">"s"</span><span class="o">).</span><span class="na">asText</span><span class="o">();</span>
-                    <span class="k">if</span> <span class="o">(</span><span class="s">"OK"</span><span class="o">.</span><span class="na">equalsIgnoreCase</span><span class="o">(</span><span class="n">status</span><span class="o">))</span> <span class="o">{</span>
-                        <span class="n">sessionAuthenticated</span><span class="o">.</span><span class="na">set</span><span class="o">(</span><span class="kc">true</span><span class="o">);</span>
-                        <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"✅ Broker confirmed session authentication! Flushing {} queued subscriptions."</span><span class="o">,</span> 
-                                <span class="n">subscribedSymbols</span><span class="o">.</span><span class="na">size</span><span class="o">());</span>
-
-                        <span class="c1">// Dispatch all registered subscriptions</span>
-                        <span class="k">for</span> <span class="o">(</span><span class="nc">String</span> <span class="n">key</span> <span class="o">:</span> <span class="n">subscribedSymbols</span><span class="o">)</span> <span class="o">{</span>
-                            <span class="n">sendSubscriptionPacket</span><span class="o">(</span><span class="n">key</span><span class="o">);</span>
-                        <span class="o">}</span>
-                    <span class="o">}</span> <span class="k">else</span> <span class="o">{</span>
-                        <span class="n">log</span><span class="o">.</span><span class="na">error</span><span class="o">(</span><span class="s">"❌ Broker rejected session: {}. Check user ID and token validity."</span><span class="o">,</span> <span class="n">message</span><span class="o">);</span>
-                    <span class="o">}</span>
-                    <span class="k">return</span><span class="o">;</span>
-                <span class="o">}</span>
-
-                <span class="c1">// 2. Initial Touchline Snapshot ("tk") or Real-Time Tick ("tf")</span>
-                <span class="k">if</span> <span class="o">(</span><span class="s">"tk"</span><span class="o">.</span><span class="na">equalsIgnoreCase</span><span class="o">(</span><span class="n">type</span><span class="o">)</span> <span class="o">||</span> <span class="s">"tf"</span><span class="o">.</span><span class="na">equalsIgnoreCase</span><span class="o">(</span><span class="n">type</span><span class="o">))</span> <span class="o">{</span>
-                    <span class="nc">String</span> <span class="n">token</span> <span class="o">=</span> <span class="n">root</span><span class="o">.</span><span class="na">path</span><span class="o">(</span><span class="s">"tk"</span><span class="o">).</span><span class="na">asText</span><span class="o">();</span>
-                    <span class="nc">String</span> <span class="n">exchange</span> <span class="o">=</span> <span class="n">root</span><span class="o">.</span><span class="na">path</span><span class="o">(</span><span class="s">"e"</span><span class="o">).</span><span class="na">asText</span><span class="o">(</span><span class="s">"NSE"</span><span class="o">);</span>
-                    <span class="kt">double</span> <span class="n">ltp</span> <span class="o">=</span> <span class="n">root</span><span class="o">.</span><span class="na">path</span><span class="o">(</span><span class="s">"lp"</span><span class="o">).</span><span class="na">asDouble</span><span class="o">(</span><span class="mf">0.0</span><span class="o">);</span>
-                    <span class="kt">long</span> <span class="n">volume</span> <span class="o">=</span> <span class="n">root</span><span class="o">.</span><span class="na">path</span><span class="o">(</span><span class="s">"v"</span><span class="o">).</span><span class="na">asLong</span><span class="o">(</span><span class="mi">0</span><span class="o">);</span>
-
-                    <span class="c1">// Touchline packet may also contain VWAP (ap), Day High (h), Day Low (l)</span>
-                    <span class="kt">double</span> <span class="n">dayHigh</span> <span class="o">=</span> <span class="n">root</span><span class="o">.</span><span class="na">path</span><span class="o">(</span><span class="s">"h"</span><span class="o">).</span><span class="na">asDouble</span><span class="o">(</span><span class="mf">0.0</span><span class="o">);</span>
-                    <span class="kt">double</span> <span class="n">dayLow</span> <span class="o">=</span> <span class="n">root</span><span class="o">.</span><span class="na">path</span><span class="o">(</span><span class="s">"l"</span><span class="o">).</span><span class="na">asDouble</span><span class="o">(</span><span class="mf">0.0</span><span class="o">);</span>
-
-                    <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"[TICK] {}|{} -&gt; LTP: ₹{} | Vol: {} | High: {} | Low: {}"</span><span class="o">,</span> 
-                            <span class="n">exchange</span><span class="o">,</span> <span class="n">token</span><span class="o">,</span> <span class="n">ltp</span><span class="o">,</span> <span class="n">volume</span><span class="o">,</span> <span class="n">dayHigh</span><span class="o">,</span> <span class="n">dayLow</span><span class="o">);</span>
-                    <span class="k">return</span><span class="o">;</span>
-                <span class="o">}</span>
-
-                <span class="c1">// 3. Full Depth Order Book Feed ("df")</span>
-                <span class="k">if</span> <span class="o">(</span><span class="s">"df"</span><span class="o">.</span><span class="na">equalsIgnoreCase</span><span class="o">(</span><span class="n">type</span><span class="o">))</span> <span class="o">{</span>
-                    <span class="n">log</span><span class="o">.</span><span class="na">debug</span><span class="o">(</span><span class="s">"Received market depth update: {}"</span><span class="o">,</span> <span class="n">message</span><span class="o">);</span>
-                    <span class="k">return</span><span class="o">;</span>
-                <span class="o">}</span>
-
-                <span class="c1">// 4. Heartbeat Response ("h")</span>
-                <span class="k">if</span> <span class="o">(</span><span class="s">"h"</span><span class="o">.</span><span class="na">equalsIgnoreCase</span><span class="o">(</span><span class="n">type</span><span class="o">))</span> <span class="o">{</span>
-                    <span class="n">log</span><span class="o">.</span><span class="na">trace</span><span class="o">(</span><span class="s">"Received heartbeat pong from broker"</span><span class="o">);</span>
-                    <span class="k">return</span><span class="o">;</span>
-                <span class="o">}</span>
-
-                <span class="n">log</span><span class="o">.</span><span class="na">debug</span><span class="o">(</span><span class="s">"Unhandled incoming message: {}"</span><span class="o">,</span> <span class="n">message</span><span class="o">);</span>
-
-            <span class="o">}</span> <span class="k">catch</span> <span class="o">(</span><span class="nc">Exception</span> <span class="n">e</span><span class="o">)</span> <span class="o">{</span>
-                <span class="n">log</span><span class="o">.</span><span class="na">error</span><span class="o">(</span><span class="s">"Error processing incoming WebSocket message: {}"</span><span class="o">,</span> <span class="n">message</span><span class="o">,</span> <span class="n">e</span><span class="o">);</span>
-            <span class="o">}</span>
-        <span class="o">}</span>
-
-        <span class="nd">@Override</span>
-        <span class="kd">public</span> <span class="kt">void</span> <span class="nf">onClose</span><span class="o">(</span><span class="kt">int</span> <span class="n">code</span><span class="o">,</span> <span class="nc">String</span> <span class="n">reason</span><span class="o">,</span> <span class="kt">boolean</span> <span class="n">remote</span><span class="o">)</span> <span class="o">{</span>
-            <span class="n">sessionAuthenticated</span><span class="o">.</span><span class="na">set</span><span class="o">(</span><span class="kc">false</span><span class="o">);</span>
-            <span class="n">log</span><span class="o">.</span><span class="na">warn</span><span class="o">(</span><span class="s">"WebSocket disconnected: code={}, reason='{}', remote={}"</span><span class="o">,</span> <span class="n">code</span><span class="o">,</span> <span class="n">reason</span><span class="o">,</span> <span class="n">remote</span><span class="o">);</span>
-
-            <span class="c1">// Trigger auto-reconnect if not closed intentionally by the application</span>
-            <span class="k">if</span> <span class="o">(!</span><span class="n">isClosedExplicitly</span><span class="o">.</span><span class="na">get</span><span class="o">())</span> <span class="o">{</span>
-                <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"Scheduling automated reconnection in 5 seconds..."</span><span class="o">);</span>
-                <span class="n">scheduler</span><span class="o">.</span><span class="na">schedule</span><span class="o">(()</span> <span class="o">-&gt;</span> <span class="o">{</span>
-                    <span class="k">try</span> <span class="o">{</span>
-                        <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"Attempting reconnection to Shoonya WebSocket..."</span><span class="o">);</span>
-                        <span class="nc">ShoonyaMarketDataClient</span><span class="o">.</span><span class="na">this</span><span class="o">.</span><span class="na">connect</span><span class="o">();</span>
-                    <span class="o">}</span> <span class="k">catch</span> <span class="o">(</span><span class="nc">Exception</span> <span class="n">e</span><span class="o">)</span> <span class="o">{</span>
-                        <span class="n">log</span><span class="o">.</span><span class="na">error</span><span class="o">(</span><span class="s">"Reconnection attempt failed. Will retry on next cycle."</span><span class="o">,</span> <span class="n">e</span><span class="o">);</span>
-                    <span class="o">}</span>
-                <span class="o">},</span> <span class="mi">5</span><span class="o">,</span> <span class="nc">TimeUnit</span><span class="o">.</span><span class="na">SECONDS</span><span class="o">);</span>
-            <span class="o">}</span>
-        <span class="o">}</span>
-
-        <span class="nd">@Override</span>
-        <span class="kd">public</span> <span class="kt">void</span> <span class="nf">onError</span><span class="o">(</span><span class="nc">Exception</span> <span class="n">ex</span><span class="o">)</span> <span class="o">{</span>
-            <span class="n">log</span><span class="o">.</span><span class="na">error</span><span class="o">(</span><span class="s">"WebSocket transport error occurred"</span><span class="o">,</span> <span class="n">ex</span><span class="o">);</span>
-        <span class="o">}</span>
-    <span class="o">}</span>
-<span class="o">}</span>
-</code></pre></div></div>
-
-<hr />
-
-<h2 id="detailed-code-breakdown-how-it-works">Detailed Code Breakdown: How It Works</h2>
-
-<p>For those who want to understand the design patterns and concurrency mechanisms used in this implementation, let’s explore key architectural decisions:</p>
-
-<h3 id="1-two-stage-subscription-dispatching">1. Two-Stage Subscription Dispatching</h3>
-<p>Notice how the <code class="language-plaintext highlighter-rouge">subscribe()</code> method functions:</p>
-
-<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kd">public</span> <span class="kt">void</span> <span class="nf">subscribe</span><span class="o">(</span><span class="nc">String</span> <span class="n">exchange</span><span class="o">,</span> <span class="nc">String</span> <span class="n">token</span><span class="o">)</span> <span class="o">{</span>
-    <span class="nc">String</span> <span class="n">instrumentKey</span> <span class="o">=</span> <span class="n">exchange</span><span class="o">.</span><span class="na">trim</span><span class="o">().</span><span class="na">toUpperCase</span><span class="o">()</span> <span class="o">+</span> <span class="s">"|"</span> <span class="o">+</span> <span class="n">token</span><span class="o">.</span><span class="na">trim</span><span class="o">();</span>
-    <span class="n">subscribedSymbols</span><span class="o">.</span><span class="na">add</span><span class="o">(</span><span class="n">instrumentKey</span><span class="o">);</span>
-
-    <span class="k">if</span> <span class="o">(</span><span class="n">sessionAuthenticated</span><span class="o">.</span><span class="na">get</span><span class="o">()</span> <span class="o">&amp;&amp;</span> <span class="n">socketClient</span> <span class="o">!=</span> <span class="kc">null</span> <span class="o">&amp;&amp;</span> <span class="n">socketClient</span><span class="o">.</span><span class="na">isOpen</span><span class="o">())</span> <span class="o">{</span>
-        <span class="n">sendSubscriptionPacket</span><span class="o">(</span><span class="n">instrumentKey</span><span class="o">);</span>
-    <span class="o">}</span> <span class="k">else</span> <span class="o">{</span>
-        <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"Session not yet authenticated. Queued {} for post-handshake subscription."</span><span class="o">,</span> <span class="n">instrumentKey</span><span class="o">);</span>
-    <span class="o">}</span>
-<span class="o">}</span>
-</code></pre></div></div>
-
-<ul>
-  <li>When your application starts, you can immediately call <code class="language-plaintext highlighter-rouge">subscribe("NSE", "2885")</code> before calling <code class="language-plaintext highlighter-rouge">connect()</code>.</li>
-  <li>The key is saved in a thread-safe <code class="language-plaintext highlighter-rouge">ConcurrentHashMap.newKeySet()</code>.</li>
-  <li>Because <code class="language-plaintext highlighter-rouge">sessionAuthenticated</code> is <code class="language-plaintext highlighter-rouge">false</code>, the client <strong>does not</strong> send the packet over the wire yet.</li>
-  <li>Once the broker sends <code class="language-plaintext highlighter-rouge">{"t":"ak","s":"OK"}</code>, the <code class="language-plaintext highlighter-rouge">onMessage</code> handler flips <code class="language-plaintext highlighter-rouge">sessionAuthenticated.set(true)</code> and loops through <code class="language-plaintext highlighter-rouge">subscribedSymbols</code>, safely transmitting all queued instruments.</li>
-  <li>If you call <code class="language-plaintext highlighter-rouge">subscribe()</code> later during live market hours while already authenticated, it detects that the session is active and dispatches the packet immediately.</li>
-</ul>
-
-<h3 id="2-thread-safety-and-state-isolation">2. Thread Safety and State Isolation</h3>
-<ul>
-  <li><strong><code class="language-plaintext highlighter-rouge">AtomicBoolean sessionAuthenticated</code></strong>: Ensures atomic read-and-write state transitions between the WebSocket worker thread (which processes incoming messages) and application threads requesting new symbol subscriptions.</li>
-  <li><strong><code class="language-plaintext highlighter-rouge">AtomicBoolean isClosedExplicitly</code></strong>: Prevents infinite reconnection loops when your application deliberately shuts down.</li>
-  <li><strong><code class="language-plaintext highlighter-rouge">ScheduledExecutorService</code></strong>: A managed background thread pool that isolates periodic heartbeat tasks and reconnection delays from the main application thread.</li>
-</ul>
-
-<h3 id="3-resilient-auto-reconnection">3. Resilient Auto-Reconnection</h3>
-<p>Network blips happen—whether due to an ISP timeout, Wi-Fi fluctuation, or broker server restart.</p>
-
-<p>In <code class="language-plaintext highlighter-rouge">onClose()</code>:</p>
-<ul>
-  <li>If <code class="language-plaintext highlighter-rouge">remote == true</code> (the broker closed the connection) or a network fault occurred, the client waits 5 seconds before invoking <code class="language-plaintext highlighter-rouge">connect()</code>.</li>
-  <li>Upon reconnecting, <code class="language-plaintext highlighter-rouge">onOpen()</code> re-authenticates with the broker.</li>
-  <li>Once re-authenticated, the client automatically re-subscribes to every instrument stored in <code class="language-plaintext highlighter-rouge">subscribedSymbols</code>. Your trading engine resumes receiving ticks without requiring manual intervention or app restarts.</li>
-</ul>
-
-<hr />
-
-<h2 id="running-a-practical-test-harness">Running a Practical Test Harness</h2>
-
-<p>To test your implementation, here is a standalone executable class that authenticates, connects to the WebSocket stream, and monitors live ticks for three benchmark Indian equities:</p>
-<ol>
-  <li><strong>Reliance Industries</strong> (<code class="language-plaintext highlighter-rouge">NSE|2885</code>)</li>
-  <li><strong>Infosys</strong> (<code class="language-plaintext highlighter-rouge">NSE|1594</code>)</li>
-  <li><strong>HDFC Bank</strong> (<code class="language-plaintext highlighter-rouge">NSE|1333</code>)</li>
-</ol>
-
-<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kn">package</span> <span class="nn">com.thoughtstopen.trading.marketdata</span><span class="o">;</span>
-
-<span class="kn">import</span> <span class="nn">org.slf4j.Logger</span><span class="o">;</span>
-<span class="kn">import</span> <span class="nn">org.slf4j.LoggerFactory</span><span class="o">;</span>
-
-<span class="kd">public</span> <span class="kd">class</span> <span class="nc">MarketDataStreamingDemo</span> <span class="o">{</span>
-
-    <span class="kd">private</span> <span class="kd">static</span> <span class="kd">final</span> <span class="nc">Logger</span> <span class="n">log</span> <span class="o">=</span> <span class="nc">LoggerFactory</span><span class="o">.</span><span class="na">getLogger</span><span class="o">(</span><span class="nc">MarketDataStreamingDemo</span><span class="o">.</span><span class="na">class</span><span class="o">);</span>
-
-    <span class="kd">public</span> <span class="kd">static</span> <span class="kt">void</span> <span class="nf">main</span><span class="o">(</span><span class="nc">String</span><span class="o">[]</span> <span class="n">args</span><span class="o">)</span> <span class="o">{</span>
-        <span class="c1">// Replace with your actual Shoonya User ID and valid session Access Token</span>
-        <span class="c1">// obtained via the OAuth GenAcsTok flow</span>
-        <span class="nc">String</span> <span class="n">userId</span> <span class="o">=</span> <span class="s">"FN12345"</span><span class="o">;</span>
-        <span class="nc">String</span> <span class="n">accessToken</span> <span class="o">=</span> <span class="s">"d87f6b219e4a3c10b784e9123456789abcdef0123456789abcdef0123456789"</span><span class="o">;</span>
-
-        <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"Starting Shoonya Market Data Streaming Engine..."</span><span class="o">);</span>
-
-        <span class="nc">ShoonyaMarketDataClient</span> <span class="n">client</span> <span class="o">=</span> <span class="k">new</span> <span class="nc">ShoonyaMarketDataClient</span><span class="o">(</span><span class="n">userId</span><span class="o">,</span> <span class="n">accessToken</span><span class="o">);</span>
-
-        <span class="c1">// Pre-register watchlist instruments before connecting</span>
-        <span class="n">client</span><span class="o">.</span><span class="na">subscribe</span><span class="o">(</span><span class="s">"NSE"</span><span class="o">,</span> <span class="s">"2885"</span><span class="o">);</span> <span class="c1">// Reliance Industries Ltd.</span>
-        <span class="n">client</span><span class="o">.</span><span class="na">subscribe</span><span class="o">(</span><span class="s">"NSE"</span><span class="o">,</span> <span class="s">"1594"</span><span class="o">);</span> <span class="c1">// Infosys Ltd.</span>
-        <span class="n">client</span><span class="o">.</span><span class="na">subscribe</span><span class="o">(</span><span class="s">"NSE"</span><span class="o">,</span> <span class="s">"1333"</span><span class="o">);</span> <span class="c1">// HDFC Bank Ltd.</span>
-
-        <span class="k">try</span> <span class="o">{</span>
-            <span class="c1">// Connect to live market data feed</span>
-            <span class="n">client</span><span class="o">.</span><span class="na">connect</span><span class="o">();</span>
-
-            <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"Streaming active. Press Ctrl+C in terminal to stop."</span><span class="o">);</span>
-
-            <span class="c1">// Add runtime shutdown hook for clean termination</span>
-            <span class="nc">Runtime</span><span class="o">.</span><span class="na">getRuntime</span><span class="o">().</span><span class="na">addShutdownHook</span><span class="o">(</span><span class="k">new</span> <span class="nc">Thread</span><span class="o">(()</span> <span class="o">-&gt;</span> <span class="o">{</span>
-                <span class="n">log</span><span class="o">.</span><span class="na">info</span><span class="o">(</span><span class="s">"Shutdown hook triggered. Disconnecting..."</span><span class="o">);</span>
-                <span class="n">client</span><span class="o">.</span><span class="na">disconnect</span><span class="o">();</span>
-            <span class="o">}));</span>
-
-            <span class="c1">// Keep the main thread alive to receive streaming events</span>
-            <span class="nc">Thread</span><span class="o">.</span><span class="na">currentThread</span><span class="o">().</span><span class="na">join</span><span class="o">();</span>
-
-        <span class="o">}</span> <span class="k">catch</span> <span class="o">(</span><span class="nc">Exception</span> <span class="n">e</span><span class="o">)</span> <span class="o">{</span>
-            <span class="n">log</span><span class="o">.</span><span class="na">error</span><span class="o">(</span><span class="s">"Fatal error in market data streaming engine"</span><span class="o">,</span> <span class="n">e</span><span class="o">);</span>
-        <span class="o">}</span>
-    <span class="o">}</span>
-<span class="o">}</span>
-</code></pre></div></div>
-
-<h3 id="sample-output-log">Sample Output Log</h3>
-<p>When you launch this program during Indian market hours (9:15 AM to 3:30 PM IST), you will see the following sequence in your console:</p>
-
-<div class="language-text highlighter-rouge"><div class="highlight"><pre class="highlight"><code>[main] INFO com.thoughtstopen.trading.marketdata.ShoonyaMarketDataClient - Opening WebSocket connection to wss://api.shoonya.com/NorenWSAPI/
-[WebSocketConnectReadThread-1] INFO com.thoughtstopen.trading.marketdata.ShoonyaMarketDataClient - TCP / TLS connection established. HTTP Upgrade Status: Switching Protocols
-[WebSocketConnectReadThread-1] INFO com.thoughtstopen.trading.marketdata.ShoonyaMarketDataClient - Dispatching authorization handshake payload...
-[WebSocketConnectReadThread-1] INFO com.thoughtstopen.trading.marketdata.ShoonyaMarketDataClient - Auth packet transmitted. Waiting for acknowledgment from broker...
-[WebSocketWorker-1] INFO com.thoughtstopen.trading.marketdata.ShoonyaMarketDataClient - ✅ Broker confirmed session authentication! Flushing 3 queued subscriptions.
-[WebSocketWorker-1] INFO com.thoughtstopen.trading.marketdata.ShoonyaMarketDataClient - Dispatched touchline subscription for NSE|2885
-[WebSocketWorker-1] INFO com.thoughtstopen.trading.marketdata.ShoonyaMarketDataClient - Dispatched touchline subscription for NSE|1594
-[WebSocketWorker-1] INFO com.thoughtstopen.trading.marketdata.ShoonyaMarketDataClient - Dispatched touchline subscription for NSE|1333
-[WebSocketWorker-1] INFO com.thoughtstopen.trading.marketdata.ShoonyaMarketDataClient - [TICK] NSE|2885 -&gt; LTP: ₹1308.00 | Vol: 2493611 | High: 1314.50 | Low: 1298.10
-[WebSocketWorker-1] INFO com.thoughtstopen.trading.marketdata.ShoonyaMarketDataClient - [TICK] NSE|1594 -&gt; LTP: ₹1620.40 | Vol: 1102840 | High: 1632.00 | Low: 1612.00
-[WebSocketWorker-1] INFO com.thoughtstopen.trading.marketdata.ShoonyaMarketDataClient - [TICK] NSE|1333 -&gt; LTP: ₹700.10 | Vol: 3829100 | High: 706.50 | Low: 698.00
-[WebSocketWorker-1] INFO com.thoughtstopen.trading.marketdata.ShoonyaMarketDataClient - [TICK] NSE|2885 -&gt; LTP: ₹1308.15 | Vol: 2493720 | High: 1314.50 | Low: 1298.10
-</code></pre></div></div>
-
-<hr />
-
-<h2 id="troubleshooting--verification-checklist">Troubleshooting &amp; Verification Checklist</h2>
-
-<p>If your feed fails to stream, run through this quick diagnostic checklist:</p>
-
-<ol>
-  <li><strong>Verify Outbound Handshake Packet:</strong><br />
-Ensure your log displays task code <code class="language-plaintext highlighter-rouge">"t":"a"</code> and key <code class="language-plaintext highlighter-rouge">"accesstoken"</code>. If it says <code class="language-plaintext highlighter-rouge">"susertoken"</code> or <code class="language-plaintext highlighter-rouge">"t":"c"</code>, the broker will reject it with <code class="language-plaintext highlighter-rouge">{"t":"ck","s":"NOT_OK"}</code>.</li>
-  <li><strong>Confirm Immediate Inbound Acknowledgment:</strong><br />
-You must see <code class="language-plaintext highlighter-rouge">{"t":"ak","s":"OK"}</code> before any ticks will be routed to your socket. If you see <code class="language-plaintext highlighter-rouge">"s":"NOT_OK"</code>, your session access token has expired and must be refreshed via the REST OAuth flow.</li>
-  <li><strong>Verify the Single-Socket Rule:</strong><br />
-Ensure you do not have the Shoonya mobile app open, the web terminal open at <a href="https://trade.shoonya.com/" target="_blank" rel="noopener noreferrer">trade.shoonya.com</a>, or another IDE test process running in the background.</li>
-  <li><strong>Confirm Exchange Token Formats:</strong><br />
-Instruments must be formatted as <code class="language-plaintext highlighter-rouge">EXCHANGE|TOKEN</code> (e.g., <code class="language-plaintext highlighter-rouge">NSE|2885</code>, <code class="language-plaintext highlighter-rouge">BSE|500325</code>, <code class="language-plaintext highlighter-rouge">NFO|35000</code>). If you pass an invalid or unquoted token, the broker will discard the packet.</li>
-  <li><strong>Check Market Hours:</strong><br />
-If you run this outside active trading hours (after 3:30 PM IST or on weekends), you will still receive the initial touchline snapshot (<code class="language-plaintext highlighter-rouge">"tk"</code>), but delta ticks (<code class="language-plaintext highlighter-rouge">"tf"</code>) will pause until market open.</li>
-</ol>
-
-<hr />
-
-<h2 id="conclusion--next-steps">Conclusion &amp; Next Steps</h2>
-
-<p>Building a resilient WebSocket feed is the cornerstone of any high-performance algorithmic trading architecture. By standardizing on <code class="language-plaintext highlighter-rouge">NorenWSAPI</code>, using the verified authorization handshake, and enforcing a strict state machine that avoids premature subscriptions, you eliminate the silent failures that plague most implementations.</p>
-
-<h3 id="official-documentation--reference-links">Official Documentation &amp; Reference Links</h3>
-<p>For further reference and official broker specifications, refer to:</p>
-<ul>
-  <li><a href="https://shoonya.com/" target="_blank" rel="noopener noreferrer">Shoonya (Finvasia) Official Portal</a> — Broker overview, account features, and zero-brokerage pricing.</li>
-  <li><a href="https://shoonya.com/api" target="_blank" rel="noopener noreferrer">Shoonya API Documentation &amp; Developer Portal</a> — Official REST API specifications and Noren WebSocket protocol guides.</li>
-  <li><a href="https://trade.shoonya.com/" target="_blank" rel="noopener noreferrer">Shoonya Web Trading Terminal (PRISM)</a> — Trading console for developer key management, IP whitelisting, and TOTP setup.</li>
-  <li><a href="https://github.com/Shoonya-Dev" target="_blank" rel="noopener noreferrer">Shoonya Developer GitHub Organization</a> — Official Finvasia SDKs, community discussions, and updates.</li>
-  <li><a href="https://github.com/Shoonya-Dev/ShoonyaApi-java" target="_blank" rel="noopener noreferrer">Shoonya Official Java SDK on GitHub</a> — The reference Java SDK maintained by Finvasia.</li>
-</ul>
-
-<h3 id="where-to-go-from-here">Where to Go from Here:</h3>
-<ul>
-  <li><strong>Need help generating the access token?</strong> Read our <a href="/shoonya-java-api-authentication-guide/">Complete Guide to Shoonya API Authentication in Java</a> to learn how to automate 2FA TOTP generation and the OAuth 2.0 <code class="language-plaintext highlighter-rouge">GenAcsTok</code> exchange without third-party dependencies.</li>
-  <li><strong>New to algorithmic trading?</strong> Check out our <a href="/getting-started-algo-trading-india-shoonya/">Beginner’s Roadmap to Algorithmic Trading with Shoonya</a> for step-by-step guidance on risk management, paper trading, and strategy design.</li>
-</ul>
-
-<p>Have questions or running into a specific WebSocket error code? Leave a comment below or join the discussion!</p>]]></content><author><name></name></author><category term="programming" /><category term="java" /><category term="algorithmic-trading" /><category term="shoonya-api" /><category term="finvasia" /><category term="websockets" /><category term="stock-market-india" /><category term="nse" /><category term="bse" /><category term="fintech" /><summary type="html"><![CDATA[Learn how to stream real-time tick-by-tick stock market data using Shoonya (Finvasia) WebSocket API in Java. Step-by-step tutorial covering the NorenWSAPI protocol, handshake authentication, avoiding policy violations, and building an auto-reconnecting client.]]></summary></entry></feed>
+<p>Found this breakdown valuable? Consider supporting our technical research via the <strong>Buy Me a Coffee</strong> link on the <a href="/about/">About page</a>! ☕</p>]]></content><author><name></name></author><category term="programming" /><category term="java" /><category term="jvm" /><category term="performance" /><category term="compilers" /><category term="optimization" /><summary type="html"><![CDATA[Comprehensive deep dive into the JVM JIT compiler. Understand Tiered Compilation (Levels 0–4), Escape Analysis, Scalar Replacement, and Inlining with runnable benchmarks.]]></summary></entry></feed>
