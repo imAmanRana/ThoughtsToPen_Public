@@ -105,8 +105,8 @@ function calculateTFSA() {
     const yearInput = document.getElementById('eligibilityYear').value;
     const startYear = parseInt(yearInput);
 
-    if (!startYear || startYear < 1900 || startYear > 2026) {
-        alert("Please enter a valid year between 1900 and 2026.");
+    if (!startYear || startYear < 1900 || startYear > 2027) {
+        alert("Please enter a valid year between 1900 and 2027.");
         return;
     }
 
@@ -115,7 +115,8 @@ function calculateTFSA() {
         2013: 5500, 2014: 5500, 2015: 10000,
         2016: 5500, 2017: 5500, 2018: 5500,
         2019: 6000, 2020: 6000, 2021: 6000, 2022: 6000,
-        2023: 6500, 2024: 7000, 2025: 7000, 2026: 7000
+        2023: 6500, 2024: 7000, 2025: 7000, 2026: 7000,
+        2027: 7500
     };
 
 
@@ -131,7 +132,7 @@ function calculateTFSA() {
     const effectiveStart = Math.max(2009, startYear);
     let tableHtml = "";
 
-    for (let year = effectiveStart; year <= 2026; year++) {
+    for (let year = effectiveStart; year <= 2027; year++) {
         if (limits[year]) {
             total += limits[year];
             
